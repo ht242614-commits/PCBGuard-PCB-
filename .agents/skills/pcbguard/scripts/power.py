@@ -34,7 +34,14 @@ def passive_parts(parts, prefix, a, b):
 def scan(schematic, pcb, board_id, title):
     """仅识别已核对的精确型号。位号、网名和分压阻值均来自输入工程。"""
     parts = netlist_components(Path(schematic))
-    placed = pcb_components(board_records(Path(pcb)))
+    from layout import layout
+    records = board_records(Path(pcb))
+    placed = pcb_components(records)
+    geometry = layout(Path(pcb), records, placed)
+    return analyze_design(parts, placed, geometry, board_id, title, schematic, pcb)
+
+
+def analyze_design(parts, placed, geometry, board_id, title, schematic, pcb):
     models = load_json(RESOURCES / "power-models.json")
     rails, issues, unknown = [], [], []
     for ref, part in parts.items():
@@ -69,6 +76,9 @@ def scan(schematic, pcb, board_id, title):
                 raise ValueError(f"SW 到分压输出之间应有一颗电感，找到 {inductors}；不能确认 Buck 输出")
             if any(not pins.get(n) or pins[n] == ground for n in spec["vin"] + [spec["en"]]):
                 raise ValueError("输入或 EN 引脚网络缺失/接地，先核对工程")
+            for resistor in (high, low):
+                if not parts[resistor]["value"]:
+                    raise ValueError(f"{resistor} 缺少可读取的阻值，请在原理图属性核对 Value")
             rh, rl = quantity(parts[high]["value"], "ohm"), quantity(parts[low]["value"], "ohm")
             warnings = []
             for resistor in (high, low):
@@ -106,7 +116,7 @@ def scan(schematic, pcb, board_id, title):
                 pos = placed.get(r, {})
                 matched = network(placed, contact) == network(parts, contact)
                 locations[contact] = {"x": pos.get("x"), "y": pos.get("y"), "layer": pos.get("layer"),
-                                      "matched": matched, "precision": "器件中心，未解析焊盘几何"}
+                                      "matched": matched, "precision": "封装焊盘中心" if len(geometry["pads"].get(contact, [])) == 1 else "器件中心，未解析焊盘几何"}
             rails.append({"id": ref, "model": name, "spec": spec, "ground": ground,
                           "ground_points": ground_points, "roles": roles, "locations": locations,
                           "upper": high, "lower": low, "upper_ohm": rh, "lower_ohm": rl,
@@ -126,7 +136,7 @@ def scan(schematic, pcb, board_id, title):
                               if r is not rail and any(role["net"] == out for key, role in r["roles"].items() if key.startswith("vin"))]
     rails.sort(key=lambda r: (int(''.join(c for c in r['id'] if c.isdigit()) or 0), r['id']))
     return {"id": board_id, "title": title, "rails": rails, "issues": issues, "unknown": unknown,
-            "parts": placed, "schematic": str(schematic), "pcb": str(pcb),
+            "geometry": geometry, "parts": placed, "schematic": str(schematic), "pcb": str(pcb),
             "boundary": "只支持型号库中的可调 Buck；未识别芯片、电平、铜皮导通、瞬态稳定性均不在本次通过范围。"}
 
 

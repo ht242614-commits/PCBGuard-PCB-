@@ -51,7 +51,7 @@ def read_board(path, expected_uuid=None):
                 if active and found:
                     raise ValueError("文件包含多个匹配的 PCB 文档，请提供单板快照")
                 found |= active
-            elif active and kind in {"NET", "VIA", "COMPONENT", "ATTR", "PAD_NET", "LINE", "POLY"}:
+            elif active and kind in {"NET", "VIA", "COMPONENT", "ATTR", "PAD_NET", "LINE", "POLY", "PAD"}:
                 key = kind, meta["id"]
                 # 同一图元可有多次记录。最新记录的空正文表示删除。
                 ticket = int(meta["ticket"])

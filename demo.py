@@ -86,7 +86,7 @@ def main():
     args = parser.parse_args()
     lines = serializer_review(args.excerpt)
     from power_demo import load_boards, prepare
-    prepare(load_boards(), ROOT / "reports/电源排查工作台.html")
+    prepare(load_boards(full_local=not args.excerpt), ROOT / "reports/电源排查工作台.html")
     lines += ["[电源排查工作台](电源排查工作台.html) · [电源分析验证](电源分析验证.md)",
               "交互运行：`python -X utf8 power_demo.py --serve`，再打开终端打印的本机地址。", ""]
     lines += review("从拆下实测到工程复查 · 霍尔板 R1", "hall/r1.json", [
