@@ -10,7 +10,9 @@
 python -X utf8 power_demo.py --serve
 ```
 
-在浏览器中打开终端打印的本机地址（默认 `http://127.0.0.1:8765/`）。安装 Python 3.9+ 即可，无需第三方运行依赖；程序不会自动打开浏览器。也可双击 [启动电源排查.cmd](启动电源排查.cmd)。停止服务按 Ctrl+C。只生成报告用 `python -X utf8 power_demo.py`。
+在浏览器中打开终端打印的本机地址（默认 `http://127.0.0.1:8765/`）。安装 Python 3.9+ 即可，无需第三方运行依赖；程序不会自动打开浏览器。也可在本机双击 [启动本地电源排查服务.cmd](启动本地电源排查服务.cmd)，保持命令窗口打开，再手动打开上述地址；停止服务按 Ctrl+C。只生成报告用 `python -X utf8 power_demo.py`。
+
+两个 `.cmd` 是 Windows 批处理入口，负责调用 Python，主体程序在 `.py` 文件中。`生成案例报告.cmd` 只重放案例、输出报告；`启动本地电源排查服务.cmd` 才启动可输入读数的本机网页服务。它们需要 Python，不是免安装的独立 EXE。在 GitHub 网页点击只能查看源码；请先下载整个仓库并解压，在本机运行，不要只下载 `.cmd` 文件。
 
 ![电源排查工作台](docs/images/power-workbench.png)
 
@@ -24,6 +26,8 @@ python -X utf8 power_demo.py --serve
 地图使用真实器件中心坐标，显示位号、针号、层与网络匹配情况，**未解析精确焊盘外形和位置**。串化板 R36 的名称与 Value 存在冲突，该路会要求先核对选料；推算值不能直接当作实物验收值。输出窗口 ±5% 是排查阈值，电压达标与功能通过分开记录。
 
 [电源流程及输入格式](.agents/skills/pcbguard/references/power.md) · [实际验证记录](docs/电源验证记录.md) · [目标验收表](ACCEPTANCE.md) · [参赛提交清单](docs/参赛提交清单.md)
+
+[演示视频录制步骤与旁白](docs/演示视频录制脚本.md) · [2000字以内的立项目标完成情况简述](docs/立项目标完成情况简述.txt)
 
 ### 三个可复现的电源场景
 
@@ -49,7 +53,7 @@ python -X utf8 -m unittest discover -s tests -v
 
 ## 第一次使用
 
-Windows 下安装 Python 3.9 或更高版本后，双击 [双击体验.cmd](双击体验.cmd)。也可以在项目根目录执行下面的命令。示例只使用 Python 标准库。
+Windows 下安装 Python 3.9 或更高版本后，在本机双击 [生成案例报告.cmd](生成案例报告.cmd)，按终端打印的路径查看生成的报告。这个入口不启动交互服务。也可以在项目根目录执行下面的命令。示例只使用 Python 标准库。
 
 ```powershell
 python -X utf8 demo.py
