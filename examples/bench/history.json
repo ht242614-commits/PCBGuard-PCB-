@@ -1,0 +1,18 @@
+{
+  "context": "历史调试记录节选。保持拨杆时用户报告模块的 H2-3 和 H2-4 都约 3.3 V，调试器读取时已回中。12 V 为电源设置，芯片端 VM 和 DVDD 均缺同状态实测值。",
+  "readings": [
+    {
+      "device": "DRV8428",
+      "stage": "保持拨杆",
+      "source": "用户口述，模块排针",
+      "point": "DVDD",
+      "state": "芯片状态待确认",
+      "header_h2_3_v": 3.3,
+      "header_h2_4_v": 3.3,
+      "nsleep_v": null,
+      "vm_v": null,
+      "voltage_v": null,
+      "load": "待确认"
+    }
+  ]
+}

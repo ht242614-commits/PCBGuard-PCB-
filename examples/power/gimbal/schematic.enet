@@ -1,0 +1,2382 @@
+{
+  "version": "2.0.0",
+  "components": {
+    "U1": {
+      "props": {
+        "Designator": "U1",
+        "DeviceName": "STM32F103RCT6",
+        "Value": "STM32F103RCT6"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "+3V3"
+        },
+        "2": {
+          "number": "2",
+          "net": ""
+        },
+        "3": {
+          "number": "3",
+          "net": ""
+        },
+        "4": {
+          "number": "4",
+          "net": ""
+        },
+        "5": {
+          "number": "5",
+          "net": "OSC_IN"
+        },
+        "6": {
+          "number": "6",
+          "net": "OSC_OUT"
+        },
+        "7": {
+          "number": "7",
+          "net": "NRST"
+        },
+        "8": {
+          "number": "8",
+          "net": "POT0"
+        },
+        "9": {
+          "number": "9",
+          "net": "POT1"
+        },
+        "10": {
+          "number": "10",
+          "net": "POT2"
+        },
+        "11": {
+          "number": "11",
+          "net": "BUT"
+        },
+        "12": {
+          "number": "12",
+          "net": "GND"
+        },
+        "13": {
+          "number": "13",
+          "net": "+3V3"
+        },
+        "14": {
+          "number": "14",
+          "net": ""
+        },
+        "15": {
+          "number": "15",
+          "net": "M2_B"
+        },
+        "16": {
+          "number": "16",
+          "net": "M1_C"
+        },
+        "17": {
+          "number": "17",
+          "net": "M1_B"
+        },
+        "18": {
+          "number": "18",
+          "net": "GND"
+        },
+        "19": {
+          "number": "19",
+          "net": "+3V3"
+        },
+        "20": {
+          "number": "20",
+          "net": ""
+        },
+        "21": {
+          "number": "21",
+          "net": "VBAT_SENSE"
+        },
+        "22": {
+          "number": "22",
+          "net": "M1_A"
+        },
+        "23": {
+          "number": "23",
+          "net": "M0_C"
+        },
+        "24": {
+          "number": "24",
+          "net": "SBUS_INV"
+        },
+        "25": {
+          "number": "25",
+          "net": ""
+        },
+        "26": {
+          "number": "26",
+          "net": "M0_B"
+        },
+        "27": {
+          "number": "27",
+          "net": "M0_A"
+        },
+        "28": {
+          "number": "28",
+          "net": "BOOT1"
+        },
+        "29": {
+          "number": "29",
+          "net": "IMU_SCL"
+        },
+        "30": {
+          "number": "30",
+          "net": "IMU_SDA"
+        },
+        "31": {
+          "number": "31",
+          "net": "GND"
+        },
+        "32": {
+          "number": "32",
+          "net": "+3V3"
+        },
+        "33": {
+          "number": "33",
+          "net": "LED0"
+        },
+        "34": {
+          "number": "34",
+          "net": "LED1"
+        },
+        "35": {
+          "number": "35",
+          "net": "DRV_nSLEEP"
+        },
+        "36": {
+          "number": "36",
+          "net": "DRV_nFAULT"
+        },
+        "37": {
+          "number": "37",
+          "net": "RC2_0"
+        },
+        "38": {
+          "number": "38",
+          "net": "RC2_1"
+        },
+        "39": {
+          "number": "39",
+          "net": "RC2_2"
+        },
+        "40": {
+          "number": "40",
+          "net": "RC2_3"
+        },
+        "41": {
+          "number": "41",
+          "net": "RC2"
+        },
+        "42": {
+          "number": "42",
+          "net": "RC1"
+        },
+        "43": {
+          "number": "43",
+          "net": "USART1_RX"
+        },
+        "44": {
+          "number": "44",
+          "net": "USB_DM"
+        },
+        "45": {
+          "number": "45",
+          "net": "USB_DP"
+        },
+        "46": {
+          "number": "46",
+          "net": "SWDIO"
+        },
+        "47": {
+          "number": "47",
+          "net": "GND"
+        },
+        "48": {
+          "number": "48",
+          "net": "+3V3"
+        },
+        "49": {
+          "number": "49",
+          "net": "SWCLK"
+        },
+        "50": {
+          "number": "50",
+          "net": "AUX2"
+        },
+        "51": {
+          "number": "51",
+          "net": "UART4_TX"
+        },
+        "52": {
+          "number": "52",
+          "net": "UART4_RX"
+        },
+        "53": {
+          "number": "53",
+          "net": ""
+        },
+        "54": {
+          "number": "54",
+          "net": ""
+        },
+        "55": {
+          "number": "55",
+          "net": ""
+        },
+        "56": {
+          "number": "56",
+          "net": ""
+        },
+        "57": {
+          "number": "57",
+          "net": "USB_PULLUP_EN"
+        },
+        "58": {
+          "number": "58",
+          "net": "IMU2_SCL"
+        },
+        "59": {
+          "number": "59",
+          "net": "IMU2_SDA"
+        },
+        "60": {
+          "number": "60",
+          "net": "BOOT0"
+        },
+        "61": {
+          "number": "61",
+          "net": "M2_C"
+        },
+        "62": {
+          "number": "62",
+          "net": "M2_A"
+        },
+        "63": {
+          "number": "63",
+          "net": "GND"
+        },
+        "64": {
+          "number": "64",
+          "net": "+3V3"
+        }
+      }
+    },
+    "C1": {
+      "props": {
+        "Designator": "C1",
+        "DeviceName": "CC0603KRX7R9BB104",
+        "Value": "100nF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "+3V3"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C2": {
+      "props": {
+        "Designator": "C2",
+        "DeviceName": "CC0603KRX7R9BB104",
+        "Value": "100nF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "+3V3"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C3": {
+      "props": {
+        "Designator": "C3",
+        "DeviceName": "CC0603KRX7R9BB104",
+        "Value": "100nF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "+3V3"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C4": {
+      "props": {
+        "Designator": "C4",
+        "DeviceName": "CC0603KRX7R9BB104",
+        "Value": "100nF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "+3V3"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C5": {
+      "props": {
+        "Designator": "C5",
+        "DeviceName": "CL10A106KP8NNNC",
+        "Value": "10uF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "+3V3"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C6": {
+      "props": {
+        "Designator": "C6",
+        "DeviceName": "CC0603KRX7R9BB104",
+        "Value": "100nF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "+3V3"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C7": {
+      "props": {
+        "Designator": "C7",
+        "DeviceName": "CL10A105KB8NNNC",
+        "Value": "1uF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "+3V3"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "Y1": {
+      "props": {
+        "Designator": "Y1",
+        "DeviceName": "X22EL89COI-111YLC-8M",
+        "Value": "8MHz"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "OSC_IN"
+        },
+        "2": {
+          "number": "2",
+          "net": "OSC_OUT"
+        }
+      }
+    },
+    "C8": {
+      "props": {
+        "Designator": "C8",
+        "DeviceName": "0402CG180J500NT",
+        "Value": "18pF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "OSC_IN"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C9": {
+      "props": {
+        "Designator": "C9",
+        "DeviceName": "0402CG180J500NT",
+        "Value": "18pF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "OSC_OUT"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "SW1": {
+      "props": {
+        "Designator": "SW1",
+        "DeviceName": "TS263065A 340gf SX BD SMD Tactile Switch",
+        "Value": "TS263065A 340gf SX BD SMD Tactile Switch"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "NRST"
+        },
+        "2": {
+          "number": "2",
+          "net": "NRST"
+        },
+        "3": {
+          "number": "3",
+          "net": "GND"
+        },
+        "4": {
+          "number": "4",
+          "net": "GND"
+        }
+      }
+    },
+    "C10": {
+      "props": {
+        "Designator": "C10",
+        "DeviceName": "CC0603KRX7R9BB104",
+        "Value": "100nF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "NRST"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "SW2": {
+      "props": {
+        "Designator": "SW2",
+        "DeviceName": "TS263065A 340gf SX BD SMD Tactile Switch",
+        "Value": "TS263065A 340gf SX BD SMD Tactile Switch"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "BOOT0"
+        },
+        "2": {
+          "number": "2",
+          "net": "BOOT0"
+        },
+        "3": {
+          "number": "3",
+          "net": "+3V3"
+        },
+        "4": {
+          "number": "4",
+          "net": "+3V3"
+        }
+      }
+    },
+    "R1": {
+      "props": {
+        "Designator": "R1",
+        "DeviceName": "0603WAF1002T5E",
+        "Value": "10kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "BOOT0"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "R2": {
+      "props": {
+        "Designator": "R2",
+        "DeviceName": "0603WAF1002T5E",
+        "Value": "10kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "BOOT1"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "J14": {
+      "props": {
+        "Designator": "J14",
+        "DeviceName": "PH2.54-1X4P-H25",
+        "Value": "PH2.54-1X4P-H25"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "SWDIO"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        },
+        "3": {
+          "number": "3",
+          "net": "SWCLK"
+        },
+        "4": {
+          "number": "4",
+          "net": "+3V3"
+        }
+      }
+    },
+    "U2": {
+      "props": {
+        "Designator": "U2",
+        "DeviceName": "DRV8311HRRWR",
+        "Value": "DRV8311HRRWR"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "DRV_nFAULT"
+        },
+        "2": {
+          "number": "2",
+          "net": "AVDD0"
+        },
+        "3": {
+          "number": "3",
+          "net": ""
+        },
+        "4": {
+          "number": "4",
+          "net": ""
+        },
+        "5": {
+          "number": "5",
+          "net": ""
+        },
+        "6": {
+          "number": "6",
+          "net": "CP0"
+        },
+        "7": {
+          "number": "7",
+          "net": "VM"
+        },
+        "8": {
+          "number": "8",
+          "net": "VM"
+        },
+        "9": {
+          "number": "9",
+          "net": "GND"
+        },
+        "10": {
+          "number": "10",
+          "net": "MOT0_A"
+        },
+        "11": {
+          "number": "11",
+          "net": "MOT0_B"
+        },
+        "12": {
+          "number": "12",
+          "net": "MOT0_C"
+        },
+        "13": {
+          "number": "13",
+          "net": "M0_C"
+        },
+        "14": {
+          "number": "14",
+          "net": "M0_B"
+        },
+        "15": {
+          "number": "15",
+          "net": "M0_A"
+        },
+        "16": {
+          "number": "16",
+          "net": "GND"
+        },
+        "17": {
+          "number": "17",
+          "net": "AVDD0"
+        },
+        "18": {
+          "number": "18",
+          "net": "AVDD0"
+        },
+        "19": {
+          "number": "19",
+          "net": "AVDD0"
+        },
+        "20": {
+          "number": "20",
+          "net": "AVDD0"
+        },
+        "21": {
+          "number": "21",
+          "net": "GND"
+        },
+        "22": {
+          "number": "22",
+          "net": ""
+        },
+        "23": {
+          "number": "23",
+          "net": "AVDD0"
+        },
+        "24": {
+          "number": "24",
+          "net": "DRV_nSLEEP"
+        },
+        "25": {
+          "number": "25",
+          "net": "GND"
+        }
+      }
+    },
+    "U3": {
+      "props": {
+        "Designator": "U3",
+        "DeviceName": "DRV8311HRRWR",
+        "Value": "DRV8311HRRWR"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "DRV_nFAULT"
+        },
+        "2": {
+          "number": "2",
+          "net": "AVDD1"
+        },
+        "3": {
+          "number": "3",
+          "net": ""
+        },
+        "4": {
+          "number": "4",
+          "net": ""
+        },
+        "5": {
+          "number": "5",
+          "net": ""
+        },
+        "6": {
+          "number": "6",
+          "net": "CP1"
+        },
+        "7": {
+          "number": "7",
+          "net": "VM"
+        },
+        "8": {
+          "number": "8",
+          "net": "VM"
+        },
+        "9": {
+          "number": "9",
+          "net": "GND"
+        },
+        "10": {
+          "number": "10",
+          "net": "MOT1_A"
+        },
+        "11": {
+          "number": "11",
+          "net": "MOT1_B"
+        },
+        "12": {
+          "number": "12",
+          "net": "MOT1_C"
+        },
+        "13": {
+          "number": "13",
+          "net": "M1_C"
+        },
+        "14": {
+          "number": "14",
+          "net": "M1_B"
+        },
+        "15": {
+          "number": "15",
+          "net": "M1_A"
+        },
+        "16": {
+          "number": "16",
+          "net": "GND"
+        },
+        "17": {
+          "number": "17",
+          "net": "AVDD1"
+        },
+        "18": {
+          "number": "18",
+          "net": "AVDD1"
+        },
+        "19": {
+          "number": "19",
+          "net": "AVDD1"
+        },
+        "20": {
+          "number": "20",
+          "net": "AVDD1"
+        },
+        "21": {
+          "number": "21",
+          "net": "GND"
+        },
+        "22": {
+          "number": "22",
+          "net": ""
+        },
+        "23": {
+          "number": "23",
+          "net": "AVDD1"
+        },
+        "24": {
+          "number": "24",
+          "net": "DRV_nSLEEP"
+        },
+        "25": {
+          "number": "25",
+          "net": "GND"
+        }
+      }
+    },
+    "U4": {
+      "props": {
+        "Designator": "U4",
+        "DeviceName": "DRV8311HRRWR",
+        "Value": "DRV8311HRRWR"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "DRV_nFAULT"
+        },
+        "2": {
+          "number": "2",
+          "net": "AVDD2"
+        },
+        "3": {
+          "number": "3",
+          "net": ""
+        },
+        "4": {
+          "number": "4",
+          "net": ""
+        },
+        "5": {
+          "number": "5",
+          "net": ""
+        },
+        "6": {
+          "number": "6",
+          "net": "CP2"
+        },
+        "7": {
+          "number": "7",
+          "net": "VM"
+        },
+        "8": {
+          "number": "8",
+          "net": "VM"
+        },
+        "9": {
+          "number": "9",
+          "net": "GND"
+        },
+        "10": {
+          "number": "10",
+          "net": "MOT2_A"
+        },
+        "11": {
+          "number": "11",
+          "net": "MOT2_B"
+        },
+        "12": {
+          "number": "12",
+          "net": "MOT2_C"
+        },
+        "13": {
+          "number": "13",
+          "net": "M2_C"
+        },
+        "14": {
+          "number": "14",
+          "net": "M2_B"
+        },
+        "15": {
+          "number": "15",
+          "net": "M2_A"
+        },
+        "16": {
+          "number": "16",
+          "net": "GND"
+        },
+        "17": {
+          "number": "17",
+          "net": "AVDD2"
+        },
+        "18": {
+          "number": "18",
+          "net": "AVDD2"
+        },
+        "19": {
+          "number": "19",
+          "net": "AVDD2"
+        },
+        "20": {
+          "number": "20",
+          "net": "AVDD2"
+        },
+        "21": {
+          "number": "21",
+          "net": "GND"
+        },
+        "22": {
+          "number": "22",
+          "net": ""
+        },
+        "23": {
+          "number": "23",
+          "net": "AVDD2"
+        },
+        "24": {
+          "number": "24",
+          "net": "DRV_nSLEEP"
+        },
+        "25": {
+          "number": "25",
+          "net": "GND"
+        }
+      }
+    },
+    "C11": {
+      "props": {
+        "Designator": "C11",
+        "DeviceName": "CC0603KRX7R9BB104",
+        "Value": "100nF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VM"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C12": {
+      "props": {
+        "Designator": "C12",
+        "DeviceName": "CL21A106KAYNNNE_C15850",
+        "Value": "10uF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VM"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C13": {
+      "props": {
+        "Designator": "C13",
+        "DeviceName": "CC0603KRX7R9BB104",
+        "Value": "100nF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "CP0"
+        },
+        "2": {
+          "number": "2",
+          "net": "VM"
+        }
+      }
+    },
+    "C14": {
+      "props": {
+        "Designator": "C14",
+        "DeviceName": "CL10A105KB8NNNC",
+        "Value": "1uF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "AVDD0"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C15": {
+      "props": {
+        "Designator": "C15",
+        "DeviceName": "CC0603KRX7R9BB104",
+        "Value": "100nF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "AVDD0"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "J2": {
+      "props": {
+        "Designator": "J2",
+        "DeviceName": "B3B-XH-A(LF)(SN)",
+        "Value": "B3B-XH-A(LF)(SN)"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "MOT0_A"
+        },
+        "2": {
+          "number": "2",
+          "net": "MOT0_B"
+        },
+        "3": {
+          "number": "3",
+          "net": "MOT0_C"
+        }
+      }
+    },
+    "C16": {
+      "props": {
+        "Designator": "C16",
+        "DeviceName": "CC0603KRX7R9BB104",
+        "Value": "100nF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VM"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C17": {
+      "props": {
+        "Designator": "C17",
+        "DeviceName": "CL21A106KAYNNNE_C15850",
+        "Value": "10uF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VM"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C18": {
+      "props": {
+        "Designator": "C18",
+        "DeviceName": "CC0603KRX7R9BB104",
+        "Value": "100nF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "CP1"
+        },
+        "2": {
+          "number": "2",
+          "net": "VM"
+        }
+      }
+    },
+    "C19": {
+      "props": {
+        "Designator": "C19",
+        "DeviceName": "CL10A105KB8NNNC",
+        "Value": "1uF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "AVDD1"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C20": {
+      "props": {
+        "Designator": "C20",
+        "DeviceName": "CC0603KRX7R9BB104",
+        "Value": "100nF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "AVDD1"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "J3": {
+      "props": {
+        "Designator": "J3",
+        "DeviceName": "B3B-XH-A(LF)(SN)",
+        "Value": "B3B-XH-A(LF)(SN)"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "MOT1_A"
+        },
+        "2": {
+          "number": "2",
+          "net": "MOT1_B"
+        },
+        "3": {
+          "number": "3",
+          "net": "MOT1_C"
+        }
+      }
+    },
+    "C21": {
+      "props": {
+        "Designator": "C21",
+        "DeviceName": "CC0603KRX7R9BB104",
+        "Value": "100nF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VM"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C22": {
+      "props": {
+        "Designator": "C22",
+        "DeviceName": "CL21A106KAYNNNE_C15850",
+        "Value": "10uF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VM"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C23": {
+      "props": {
+        "Designator": "C23",
+        "DeviceName": "CC0603KRX7R9BB104",
+        "Value": "100nF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "CP2"
+        },
+        "2": {
+          "number": "2",
+          "net": "VM"
+        }
+      }
+    },
+    "C24": {
+      "props": {
+        "Designator": "C24",
+        "DeviceName": "CL10A105KB8NNNC",
+        "Value": "1uF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "AVDD2"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C25": {
+      "props": {
+        "Designator": "C25",
+        "DeviceName": "CC0603KRX7R9BB104",
+        "Value": "100nF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "AVDD2"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "J4": {
+      "props": {
+        "Designator": "J4",
+        "DeviceName": "B3B-XH-A(LF)(SN)",
+        "Value": "B3B-XH-A(LF)(SN)"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "MOT2_A"
+        },
+        "2": {
+          "number": "2",
+          "net": "MOT2_B"
+        },
+        "3": {
+          "number": "3",
+          "net": "MOT2_C"
+        }
+      }
+    },
+    "R3": {
+      "props": {
+        "Designator": "R3",
+        "DeviceName": "0603WAF1002T5E",
+        "Value": "10kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "DRV_nSLEEP"
+        },
+        "2": {
+          "number": "2",
+          "net": "+3V3"
+        }
+      }
+    },
+    "R4": {
+      "props": {
+        "Designator": "R4",
+        "DeviceName": "0603WAF1002T5E",
+        "Value": "10kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "DRV_nFAULT"
+        },
+        "2": {
+          "number": "2",
+          "net": "+3V3"
+        }
+      }
+    },
+    "J13": {
+      "props": {
+        "Designator": "J13",
+        "DeviceName": "XT30PW-M",
+        "Value": "XT30PW-M"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "VBAT_IN"
+        },
+        "3": {
+          "number": "3",
+          "net": ""
+        },
+        "4": {
+          "number": "4",
+          "net": ""
+        }
+      }
+    },
+    "Q1": {
+      "props": {
+        "Designator": "Q1",
+        "DeviceName": "AO4407A",
+        "Value": "AO4407A"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VM"
+        },
+        "2": {
+          "number": "2",
+          "net": "VM"
+        },
+        "3": {
+          "number": "3",
+          "net": "VM"
+        },
+        "4": {
+          "number": "4",
+          "net": "Q1_G"
+        },
+        "5": {
+          "number": "5",
+          "net": "VBAT_IN"
+        },
+        "6": {
+          "number": "6",
+          "net": "VBAT_IN"
+        },
+        "7": {
+          "number": "7",
+          "net": "VBAT_IN"
+        },
+        "8": {
+          "number": "8",
+          "net": "VBAT_IN"
+        }
+      }
+    },
+    "R5": {
+      "props": {
+        "Designator": "R5",
+        "DeviceName": "0603WAF1002T5E",
+        "Value": "10kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "Q1_G"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "D1": {
+      "props": {
+        "Designator": "D1",
+        "DeviceName": "SMAJ18A",
+        "Value": "SMAJ18A"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VM"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C26": {
+      "props": {
+        "Designator": "C26",
+        "DeviceName": "CL31A226KAHNNNE",
+        "Value": "22uF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VM"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C27": {
+      "props": {
+        "Designator": "C27",
+        "DeviceName": "CL31A226KAHNNNE",
+        "Value": "22uF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VM"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C28": {
+      "props": {
+        "Designator": "C28",
+        "DeviceName": "CC0603KRX7R9BB104",
+        "Value": "100nF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VM"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "U5": {
+      "props": {
+        "Designator": "U5",
+        "DeviceName": "TPS54202DDCR",
+        "Value": "TPS54202DDCR"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "SW"
+        },
+        "3": {
+          "number": "3",
+          "net": "VM"
+        },
+        "4": {
+          "number": "4",
+          "net": "FB"
+        },
+        "5": {
+          "number": "5",
+          "net": "EN"
+        },
+        "6": {
+          "number": "6",
+          "net": "BOOT"
+        }
+      }
+    },
+    "C29": {
+      "props": {
+        "Designator": "C29",
+        "DeviceName": "1206B475K500NT",
+        "Value": "4.7uF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VM"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C30": {
+      "props": {
+        "Designator": "C30",
+        "DeviceName": "1206B475K500NT",
+        "Value": "4.7uF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VM"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C31": {
+      "props": {
+        "Designator": "C31",
+        "DeviceName": "CC0603KRX7R9BB104",
+        "Value": "100nF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VM"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "R6": {
+      "props": {
+        "Designator": "R6",
+        "DeviceName": "0603WAF1003T5E",
+        "Value": "100kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VM"
+        },
+        "2": {
+          "number": "2",
+          "net": "EN"
+        }
+      }
+    },
+    "R7": {
+      "props": {
+        "Designator": "R7",
+        "DeviceName": "0603WAF2002T5E",
+        "Value": "20kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "EN"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C32": {
+      "props": {
+        "Designator": "C32",
+        "DeviceName": "CC0603KRX7R9BB104",
+        "Value": "100nF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "BOOT"
+        },
+        "2": {
+          "number": "2",
+          "net": "SW"
+        }
+      }
+    },
+    "L1": {
+      "props": {
+        "Designator": "L1",
+        "DeviceName": "SPM5030T-100M-HZ",
+        "Value": "10uH"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "SW"
+        },
+        "2": {
+          "number": "2",
+          "net": "+5V"
+        }
+      }
+    },
+    "R8": {
+      "props": {
+        "Designator": "R8",
+        "DeviceName": "0603WAF1503T5E",
+        "Value": "150kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "+5V"
+        },
+        "2": {
+          "number": "2",
+          "net": "FB"
+        }
+      }
+    },
+    "R9": {
+      "props": {
+        "Designator": "R9",
+        "DeviceName": "0603WAF2002T5E",
+        "Value": "20kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "FB"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C33": {
+      "props": {
+        "Designator": "C33",
+        "DeviceName": "CL21A226MAQNNNE",
+        "Value": "22uF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "+5V"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C34": {
+      "props": {
+        "Designator": "C34",
+        "DeviceName": "CL21A226MAQNNNE",
+        "Value": "22uF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "+5V"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "U6": {
+      "props": {
+        "Designator": "U6",
+        "DeviceName": "XC6220B331MR-G",
+        "Value": "XC6220B331MR-G"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "+5V"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        },
+        "3": {
+          "number": "3",
+          "net": "+5V"
+        },
+        "4": {
+          "number": "4",
+          "net": ""
+        },
+        "5": {
+          "number": "5",
+          "net": "+3V3"
+        }
+      }
+    },
+    "C35": {
+      "props": {
+        "Designator": "C35",
+        "DeviceName": "CL10A105KB8NNNC",
+        "Value": "1uF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "+5V"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C36": {
+      "props": {
+        "Designator": "C36",
+        "DeviceName": "CL10A105KB8NNNC",
+        "Value": "1uF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "+3V3"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "R10": {
+      "props": {
+        "Designator": "R10",
+        "DeviceName": "0603WAF4702T5E",
+        "Value": "47kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VM"
+        },
+        "2": {
+          "number": "2",
+          "net": "VBAT_SENSE"
+        }
+      }
+    },
+    "R11": {
+      "props": {
+        "Designator": "R11",
+        "DeviceName": "0603WAF1002T5E",
+        "Value": "10kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VBAT_SENSE"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "LED1": {
+      "props": {
+        "Designator": "LED1",
+        "DeviceName": "KT-0603G",
+        "Value": "PWR"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "LED_PWR_A"
+        }
+      }
+    },
+    "R12": {
+      "props": {
+        "Designator": "R12",
+        "DeviceName": "0603WAF1001T5E",
+        "Value": "1kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "+3V3"
+        },
+        "2": {
+          "number": "2",
+          "net": "LED_PWR_A"
+        }
+      }
+    },
+    "J1": {
+      "props": {
+        "Designator": "J1",
+        "DeviceName": "TYPE-C-31-M-12",
+        "Value": "TYPE-C-31-M-12"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        },
+        "3": {
+          "number": "3",
+          "net": "GND"
+        },
+        "4": {
+          "number": "4",
+          "net": "GND"
+        },
+        "B8": {
+          "number": "B8",
+          "net": ""
+        },
+        "A5": {
+          "number": "A5",
+          "net": "CC1"
+        },
+        "B7": {
+          "number": "B7",
+          "net": "USB_DN_C"
+        },
+        "A6": {
+          "number": "A6",
+          "net": "USB_DP_C"
+        },
+        "A7": {
+          "number": "A7",
+          "net": "USB_DN_C"
+        },
+        "B6": {
+          "number": "B6",
+          "net": "USB_DP_C"
+        },
+        "A8": {
+          "number": "A8",
+          "net": ""
+        },
+        "B5": {
+          "number": "B5",
+          "net": "CC2"
+        },
+        "A1B12": {
+          "number": "A1B12",
+          "net": "GND"
+        },
+        "B1A12": {
+          "number": "B1A12",
+          "net": "GND"
+        },
+        "B4A9": {
+          "number": "B4A9",
+          "net": "VBUS"
+        },
+        "A4B9": {
+          "number": "A4B9",
+          "net": "VBUS"
+        }
+      }
+    },
+    "R13": {
+      "props": {
+        "Designator": "R13",
+        "DeviceName": "0603WAF5101T5E",
+        "Value": "5.1kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "CC1"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "R14": {
+      "props": {
+        "Designator": "R14",
+        "DeviceName": "0603WAF5101T5E",
+        "Value": "5.1kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "CC2"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "D2": {
+      "props": {
+        "Designator": "D2",
+        "DeviceName": "USBLC6-2SC6_C7519",
+        "Value": "USBLC6-2SC6"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "USB_DN_C"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        },
+        "3": {
+          "number": "3",
+          "net": "USB_DP_C"
+        },
+        "4": {
+          "number": "4",
+          "net": "USB_DP_C"
+        },
+        "5": {
+          "number": "5",
+          "net": "VBUS"
+        },
+        "6": {
+          "number": "6",
+          "net": "USB_DN_C"
+        }
+      }
+    },
+    "R15": {
+      "props": {
+        "Designator": "R15",
+        "DeviceName": "0603WAF220JT5E",
+        "Value": "22Ω"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "USB_DP_C"
+        },
+        "2": {
+          "number": "2",
+          "net": "USB_DP"
+        }
+      }
+    },
+    "R16": {
+      "props": {
+        "Designator": "R16",
+        "DeviceName": "0603WAF220JT5E",
+        "Value": "22Ω"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "USB_DN_C"
+        },
+        "2": {
+          "number": "2",
+          "net": "USB_DM"
+        }
+      }
+    },
+    "Q2": {
+      "props": {
+        "Designator": "Q2",
+        "DeviceName": "BC857B",
+        "Value": "BC857B"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "USB_PU_B"
+        },
+        "2": {
+          "number": "2",
+          "net": "+3V3"
+        },
+        "3": {
+          "number": "3",
+          "net": "USB_PU"
+        }
+      }
+    },
+    "R17": {
+      "props": {
+        "Designator": "R17",
+        "DeviceName": "0603WAF1501T5E",
+        "Value": "1.5kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "USB_PU"
+        },
+        "2": {
+          "number": "2",
+          "net": "USB_DP"
+        }
+      }
+    },
+    "R18": {
+      "props": {
+        "Designator": "R18",
+        "DeviceName": "0603WAF1002T5E",
+        "Value": "10kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "USB_PU_B"
+        },
+        "2": {
+          "number": "2",
+          "net": "USB_PULLUP_EN"
+        }
+      }
+    },
+    "J5": {
+      "props": {
+        "Designator": "J5",
+        "DeviceName": "SM04B-GHS-TB(LF)(SN)",
+        "Value": "SM04B-GHS-TB(LF)(SN)"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "+3V3"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        },
+        "3": {
+          "number": "3",
+          "net": "IMU_SCL"
+        },
+        "4": {
+          "number": "4",
+          "net": "IMU_SDA"
+        },
+        "5": {
+          "number": "5",
+          "net": ""
+        },
+        "6": {
+          "number": "6",
+          "net": ""
+        }
+      }
+    },
+    "R19": {
+      "props": {
+        "Designator": "R19",
+        "DeviceName": "0603WAF2201T5E_C4190",
+        "Value": "2.2kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "+3V3"
+        },
+        "2": {
+          "number": "2",
+          "net": "IMU_SCL"
+        }
+      }
+    },
+    "R20": {
+      "props": {
+        "Designator": "R20",
+        "DeviceName": "0603WAF2201T5E_C4190",
+        "Value": "2.2kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "+3V3"
+        },
+        "2": {
+          "number": "2",
+          "net": "IMU_SDA"
+        }
+      }
+    },
+    "J6": {
+      "props": {
+        "Designator": "J6",
+        "DeviceName": "SM04B-GHS-TB(LF)(SN)",
+        "Value": "SM04B-GHS-TB(LF)(SN)"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "+3V3"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        },
+        "3": {
+          "number": "3",
+          "net": "IMU2_SCL"
+        },
+        "4": {
+          "number": "4",
+          "net": "IMU2_SDA"
+        },
+        "5": {
+          "number": "5",
+          "net": ""
+        },
+        "6": {
+          "number": "6",
+          "net": ""
+        }
+      }
+    },
+    "R21": {
+      "props": {
+        "Designator": "R21",
+        "DeviceName": "0603WAF2201T5E_C4190",
+        "Value": "2.2kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "+3V3"
+        },
+        "2": {
+          "number": "2",
+          "net": "IMU2_SCL"
+        }
+      }
+    },
+    "R22": {
+      "props": {
+        "Designator": "R22",
+        "DeviceName": "0603WAF2201T5E_C4190",
+        "Value": "2.2kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "+3V3"
+        },
+        "2": {
+          "number": "2",
+          "net": "IMU2_SDA"
+        }
+      }
+    },
+    "J7": {
+      "props": {
+        "Designator": "J7",
+        "DeviceName": "SM04B-GHS-TB(LF)(SN)",
+        "Value": "SM04B-GHS-TB(LF)(SN)"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "RC0"
+        },
+        "3": {
+          "number": "3",
+          "net": "RC1"
+        },
+        "4": {
+          "number": "4",
+          "net": "RC2"
+        },
+        "5": {
+          "number": "5",
+          "net": ""
+        },
+        "6": {
+          "number": "6",
+          "net": ""
+        }
+      }
+    },
+    "U7": {
+      "props": {
+        "Designator": "U7",
+        "DeviceName": "SN74LVC1G86DBVR",
+        "Value": "SN74LVC1G86DBVR"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "RC0"
+        },
+        "2": {
+          "number": "2",
+          "net": "SBUS_INV"
+        },
+        "3": {
+          "number": "3",
+          "net": "GND"
+        },
+        "4": {
+          "number": "4",
+          "net": "USART1_RX"
+        },
+        "5": {
+          "number": "5",
+          "net": "+3V3"
+        }
+      }
+    },
+    "C37": {
+      "props": {
+        "Designator": "C37",
+        "DeviceName": "CC0603KRX7R9BB104",
+        "Value": "100nF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "+3V3"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "J8": {
+      "props": {
+        "Designator": "J8",
+        "DeviceName": "SM04B-GHS-TB(LF)(SN)",
+        "Value": "SM04B-GHS-TB(LF)(SN)"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "+5V"
+        },
+        "2": {
+          "number": "2",
+          "net": "UART4_TX"
+        },
+        "3": {
+          "number": "3",
+          "net": "UART4_RX"
+        },
+        "4": {
+          "number": "4",
+          "net": "GND"
+        },
+        "5": {
+          "number": "5",
+          "net": ""
+        },
+        "6": {
+          "number": "6",
+          "net": ""
+        }
+      }
+    },
+    "J9": {
+      "props": {
+        "Designator": "J9",
+        "DeviceName": "PZ254V-11-05P",
+        "Value": "PZ254V-11-05P"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "POT0"
+        },
+        "3": {
+          "number": "3",
+          "net": "POT1"
+        },
+        "4": {
+          "number": "4",
+          "net": "POT2"
+        },
+        "5": {
+          "number": "5",
+          "net": "+3V3"
+        }
+      }
+    },
+    "J10": {
+      "props": {
+        "Designator": "J10",
+        "DeviceName": "PZ254V-11-05P",
+        "Value": "PZ254V-11-05P"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "RC2_0"
+        },
+        "3": {
+          "number": "3",
+          "net": "RC2_1"
+        },
+        "4": {
+          "number": "4",
+          "net": "RC2_2"
+        },
+        "5": {
+          "number": "5",
+          "net": "RC2_3"
+        }
+      }
+    },
+    "J11": {
+      "props": {
+        "Designator": "J11",
+        "DeviceName": "PZ254V-11-02P",
+        "Value": "PZ254V-11-02P"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "BUT"
+        }
+      }
+    },
+    "J12": {
+      "props": {
+        "Designator": "J12",
+        "DeviceName": "PZ254V-11-02P",
+        "Value": "PZ254V-11-02P"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "AUX2"
+        }
+      }
+    },
+    "LED2": {
+      "props": {
+        "Designator": "LED2",
+        "DeviceName": "KT-0603G",
+        "Value": "LED0"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "LED0"
+        },
+        "2": {
+          "number": "2",
+          "net": "LED0_A"
+        }
+      }
+    },
+    "R23": {
+      "props": {
+        "Designator": "R23",
+        "DeviceName": "0603WAF1001T5E",
+        "Value": "1kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "+3V3"
+        },
+        "2": {
+          "number": "2",
+          "net": "LED0_A"
+        }
+      }
+    },
+    "LED3": {
+      "props": {
+        "Designator": "LED3",
+        "DeviceName": "KT-0603R",
+        "Value": "LED1"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "LED1_A"
+        },
+        "2": {
+          "number": "2",
+          "net": "LED1"
+        }
+      }
+    },
+    "R24": {
+      "props": {
+        "Designator": "R24",
+        "DeviceName": "0603WAF1001T5E",
+        "Value": "1kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "+3V3"
+        },
+        "2": {
+          "number": "2",
+          "net": "LED1_A"
+        }
+      }
+    }
+  }
+}

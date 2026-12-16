@@ -1,0 +1,265 @@
+{"type": "DOCHEAD", "id": "snapshot", "ticket": 1}||{"docType": "PCB", "uuid": "serializer-replay"}|
+{"type": "COMPONENT", "id": "U1", "ticket": 2}||{"layerId": 1, "x": 355.5025, "y": 201.896, "angle": 180, "attrs": {"DeviceName": "{\"name\": \"TPS54202DDCR\"}"}}|
+{"type": "ATTR", "id": "U1-label", "ticket": 3}||{"parentId": "U1", "key": "Designator", "value": "U1"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U1\", \"1\", \"p1\"]", "ticket": 4}||{"padNet": "GND"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U1\", \"2\", \"p2\"]", "ticket": 5}||{"padNet": "$2N36"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U1\", \"3\", \"p3\"]", "ticket": 6}||{"padNet": "VCC_12V"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U1\", \"4\", \"p4\"]", "ticket": 7}||{"padNet": "$2N35"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U1\", \"5\", \"p5\"]", "ticket": 8}||{"padNet": "$2N30"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U1\", \"6\", \"p6\"]", "ticket": 9}||{"padNet": "$2N38"}|
+{"type": "COMPONENT", "id": "U2", "ticket": 10}||{"layerId": 2, "x": 215.003, "y": 538.1102, "angle": 270, "attrs": {"DeviceName": "{\"name\": \"TPS62067DSGT\"}"}}|
+{"type": "ATTR", "id": "U2-label", "ticket": 11}||{"parentId": "U2", "key": "Designator", "value": "U2"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U2\", \"1\", \"p1\"]", "ticket": 12}||{"padNet": "GND"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U2\", \"2\", \"p2\"]", "ticket": 13}||{"padNet": "$2N5"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U2\", \"3\", \"p3\"]", "ticket": 14}||{"padNet": "GND"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U2\", \"4\", \"p4\"]", "ticket": 15}||{"padNet": "$2N7"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U2\", \"5\", \"p5\"]", "ticket": 16}||{"padNet": "VCC_5V"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U2\", \"6\", \"p6\"]", "ticket": 17}||{"padNet": "$2N18"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U2\", \"7\", \"p7\"]", "ticket": 18}||{"padNet": "VCC_5V"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U2\", \"8\", \"p8\"]", "ticket": 19}||{"padNet": "VCC_5V"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U2\", \"9\", \"p9\"]", "ticket": 20}||{"padNet": "GND"}|
+{"type": "COMPONENT", "id": "U3", "ticket": 21}||{"layerId": 2, "x": 445, "y": 415, "angle": 270, "attrs": {"DeviceName": "{\"name\": \"TPS62067DSGT\"}"}}|
+{"type": "ATTR", "id": "U3-label", "ticket": 22}||{"parentId": "U3", "key": "Designator", "value": "U3"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U3\", \"1\", \"p1\"]", "ticket": 23}||{"padNet": "GND"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U3\", \"2\", \"p2\"]", "ticket": 24}||{"padNet": "$2N14"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U3\", \"3\", \"p3\"]", "ticket": 25}||{"padNet": "GND"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U3\", \"4\", \"p4\"]", "ticket": 26}||{"padNet": "$2N12"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U3\", \"5\", \"p5\"]", "ticket": 27}||{"padNet": "$2N18"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U3\", \"6\", \"p6\"]", "ticket": 28}||{"padNet": ""}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U3\", \"7\", \"p7\"]", "ticket": 29}||{"padNet": "VCC_5V"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U3\", \"8\", \"p8\"]", "ticket": 30}||{"padNet": "VCC_5V"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U3\", \"9\", \"p9\"]", "ticket": 31}||{"padNet": "GND"}|
+{"type": "COMPONENT", "id": "U4", "ticket": 32}||{"layerId": 1, "x": 955.005, "y": 568.1152, "angle": 180, "attrs": {"DeviceName": "{\"name\": \"MAX96717GTJ/VY+\"}"}}|
+{"type": "ATTR", "id": "U4-label", "ticket": 33}||{"parentId": "U4", "key": "Designator", "value": "U4"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U4\", \"1\", \"p1\"]", "ticket": 34}||{"padNet": "GMSL_RESET_N"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U4\", \"9\", \"p9\"]", "ticket": 35}||{"padNet": "$3N30"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U4\", \"11\", \"p11\"]", "ticket": 36}||{"padNet": "AVDD_1V8"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U4\", \"14\", \"p14\"]", "ticket": 37}||{"padNet": "$3N48"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U4\", \"15\", \"p15\"]", "ticket": 38}||{"padNet": "VDD_1V0"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U4\", \"16\", \"p16\"]", "ticket": 39}||{"padNet": "VDD_1V8"}|
+{"type": "COMPONENT", "id": "U6", "ticket": 40}||{"layerId": 1, "x": 1485.5025, "y": 201.896, "angle": 180, "attrs": {"DeviceName": "{\"name\": \"TPS54202DDCR\"}"}}|
+{"type": "ATTR", "id": "U6-label", "ticket": 41}||{"parentId": "U6", "key": "Designator", "value": "U6"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U6\", \"1\", \"p1\"]", "ticket": 42}||{"padNet": "GND"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U6\", \"2\", \"p2\"]", "ticket": 43}||{"padNet": "$4N36"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U6\", \"3\", \"p3\"]", "ticket": 44}||{"padNet": "VCC_12V_2"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U6\", \"4\", \"p4\"]", "ticket": 45}||{"padNet": "$4N35"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U6\", \"5\", \"p5\"]", "ticket": 46}||{"padNet": "$4N30"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U6\", \"6\", \"p6\"]", "ticket": 47}||{"padNet": "$4N38"}|
+{"type": "COMPONENT", "id": "U7", "ticket": 48}||{"layerId": 2, "x": 1345, "y": 538.1102, "angle": 270, "attrs": {"DeviceName": "{\"name\": \"TPS62067DSGT\"}"}}|
+{"type": "ATTR", "id": "U7-label", "ticket": 49}||{"parentId": "U7", "key": "Designator", "value": "U7"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U7\", \"1\", \"p1\"]", "ticket": 50}||{"padNet": "GND"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U7\", \"2\", \"p2\"]", "ticket": 51}||{"padNet": "$4N5"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U7\", \"3\", \"p3\"]", "ticket": 52}||{"padNet": "GND"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U7\", \"4\", \"p4\"]", "ticket": 53}||{"padNet": "$4N7"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U7\", \"5\", \"p5\"]", "ticket": 54}||{"padNet": "VCC_5V_2"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U7\", \"6\", \"p6\"]", "ticket": 55}||{"padNet": "$4N18"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U7\", \"7\", \"p7\"]", "ticket": 56}||{"padNet": "VCC_5V_2"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U7\", \"8\", \"p8\"]", "ticket": 57}||{"padNet": "VCC_5V_2"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U7\", \"9\", \"p9\"]", "ticket": 58}||{"padNet": "GND"}|
+{"type": "COMPONENT", "id": "U8", "ticket": 59}||{"layerId": 2, "x": 2312.9, "y": 498.1102, "angle": 270, "attrs": {"DeviceName": "{\"name\": \"TPS62067DSGT\"}"}}|
+{"type": "ATTR", "id": "U8-label", "ticket": 60}||{"parentId": "U8", "key": "Designator", "value": "U8"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U8\", \"1\", \"p1\"]", "ticket": 61}||{"padNet": "GND"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U8\", \"2\", \"p2\"]", "ticket": 62}||{"padNet": "$4N14"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U8\", \"3\", \"p3\"]", "ticket": 63}||{"padNet": "GND"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U8\", \"4\", \"p4\"]", "ticket": 64}||{"padNet": "$4N12"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U8\", \"5\", \"p5\"]", "ticket": 65}||{"padNet": "$4N18"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U8\", \"6\", \"p6\"]", "ticket": 66}||{"padNet": ""}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U8\", \"7\", \"p7\"]", "ticket": 67}||{"padNet": "VCC_5V_2"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U8\", \"8\", \"p8\"]", "ticket": 68}||{"padNet": "VCC_5V_2"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U8\", \"9\", \"p9\"]", "ticket": 69}||{"padNet": "GND"}|
+{"type": "COMPONENT", "id": "U9", "ticket": 70}||{"layerId": 1, "x": 1975.005, "y": 568.1152, "angle": 180, "attrs": {"DeviceName": "{\"name\": \"MAX96717GTJ/VY+\"}"}}|
+{"type": "ATTR", "id": "U9-label", "ticket": 71}||{"parentId": "U9", "key": "Designator", "value": "U9"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U9\", \"1\", \"p1\"]", "ticket": 72}||{"padNet": "GMSL_RESET_N_2"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U9\", \"9\", \"p9\"]", "ticket": 73}||{"padNet": "$5N30"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U9\", \"11\", \"p11\"]", "ticket": 74}||{"padNet": "AVDD_1V8_2"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U9\", \"14\", \"p14\"]", "ticket": 75}||{"padNet": "$5N48"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U9\", \"15\", \"p15\"]", "ticket": 76}||{"padNet": "VDD_1V0_2"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"U9\", \"16\", \"p16\"]", "ticket": 77}||{"padNet": "VDD_1V8_2"}|
+{"type": "COMPONENT", "id": "RF1", "ticket": 78}||{"layerId": 1, "x": 655, "y": 843.1102, "angle": 90, "attrs": {"DeviceName": "{\"name\": \"AIPEX-2\"}"}}|
+{"type": "ATTR", "id": "RF1-label", "ticket": 79}||{"parentId": "RF1", "key": "Designator", "value": "RF1"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"RF1\", \"1\", \"p1\"]", "ticket": 80}||{"padNet": "GND"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"RF1\", \"4\", \"p4\"]", "ticket": 81}||{"padNet": "GMSL_COAXIAL"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"RF1\", \"3\", \"p3\"]", "ticket": 82}||{"padNet": "GND"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"RF1\", \"2\", \"p2\"]", "ticket": 83}||{"padNet": "GND"}|
+{"type": "COMPONENT", "id": "RF2", "ticket": 84}||{"layerId": 1, "x": 1669.725, "y": 843.1702, "angle": 90, "attrs": {"DeviceName": "{\"name\": \"AIPEX-2\"}"}}|
+{"type": "ATTR", "id": "RF2-label", "ticket": 85}||{"parentId": "RF2", "key": "Designator", "value": "RF2"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"RF2\", \"1\", \"p1\"]", "ticket": 86}||{"padNet": "GND"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"RF2\", \"4\", \"p4\"]", "ticket": 87}||{"padNet": "GMSL_COAXIAL_2"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"RF2\", \"3\", \"p3\"]", "ticket": 88}||{"padNet": "GND"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"RF2\", \"2\", \"p2\"]", "ticket": 89}||{"padNet": "GND"}|
+{"type": "COMPONENT", "id": "R11", "ticket": 90}||{"layerId": 1, "x": 251.2885, "y": 203.7845, "angle": 0, "attrs": {"DeviceName": "{\"name\": \"FRC0402F1003TS\"}"}}|
+{"type": "ATTR", "id": "R11-label", "ticket": 91}||{"parentId": "R11", "key": "Designator", "value": "R11"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"R11\", \"2\", \"p2\"]", "ticket": 92}||{"padNet": "$2N35"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"R11\", \"1\", \"p1\"]", "ticket": 93}||{"padNet": "VCC_5V"}|
+{"type": "COMPONENT", "id": "R12", "ticket": 94}||{"layerId": 1, "x": 251.2885, "y": 143.7845, "angle": 0, "attrs": {"DeviceName": "{\"name\": \"FRC0402F1332TS\"}"}}|
+{"type": "ATTR", "id": "R12-label", "ticket": 95}||{"parentId": "R12", "key": "Designator", "value": "R12"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"R12\", \"2\", \"p2\"]", "ticket": 96}||{"padNet": "$2N35"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"R12\", \"1\", \"p1\"]", "ticket": 97}||{"padNet": "GND"}|
+{"type": "COMPONENT", "id": "R14", "ticket": 98}||{"layerId": 2, "x": 305.003, "y": 630, "angle": 0, "attrs": {"DeviceName": "{\"name\": \"FRC0402F1003TS\"}"}}|
+{"type": "ATTR", "id": "R14-label", "ticket": 99}||{"parentId": "R14", "key": "Designator", "value": "R14"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"R14\", \"2\", \"p2\"]", "ticket": 100}||{"padNet": "VDD_1V0"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"R14\", \"1\", \"p1\"]", "ticket": 101}||{"padNet": "$2N7"}|
+{"type": "COMPONENT", "id": "R15", "ticket": 102}||{"layerId": 2, "x": 540, "y": 455, "angle": 0, "attrs": {"DeviceName": "{\"name\": \"FRC0402F2003TS\"}"}}|
+{"type": "ATTR", "id": "R15-label", "ticket": 103}||{"parentId": "R15", "key": "Designator", "value": "R15"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"R15\", \"2\", \"p2\"]", "ticket": 104}||{"padNet": "VDD_1V8"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"R15\", \"1\", \"p1\"]", "ticket": 105}||{"padNet": "$2N12"}|
+{"type": "COMPONENT", "id": "R16", "ticket": 106}||{"layerId": 2, "x": 305.003, "y": 580, "angle": 180, "attrs": {"DeviceName": "{\"name\": \"FRC0402F1503TS\"}"}}|
+{"type": "ATTR", "id": "R16-label", "ticket": 107}||{"parentId": "R16", "key": "Designator", "value": "R16"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"R16\", \"2\", \"p2\"]", "ticket": 108}||{"padNet": "$2N7"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"R16\", \"1\", \"p1\"]", "ticket": 109}||{"padNet": "GND"}|
+{"type": "COMPONENT", "id": "R18", "ticket": 110}||{"layerId": 2, "x": 537.1, "y": 501.8898, "angle": 180, "attrs": {"DeviceName": "{\"name\": \"FRC0402F1003TS\"}"}}|
+{"type": "ATTR", "id": "R18-label", "ticket": 111}||{"parentId": "R18", "key": "Designator", "value": "R18"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"R18\", \"2\", \"p2\"]", "ticket": 112}||{"padNet": "$2N12"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"R18\", \"1\", \"p1\"]", "ticket": 113}||{"padNet": "GND"}|
+{"type": "COMPONENT", "id": "R36", "ticket": 114}||{"layerId": 2, "x": 1435, "y": 630, "angle": 0, "attrs": {"DeviceName": "{\"name\": \"FRC0402F1003TS\"}"}}|
+{"type": "ATTR", "id": "R36-label", "ticket": 115}||{"parentId": "R36", "key": "Designator", "value": "R36"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"R36\", \"2\", \"p2\"]", "ticket": 116}||{"padNet": "VDD_1V0_2"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"R36\", \"1\", \"p1\"]", "ticket": 117}||{"padNet": "$4N7"}|
+{"type": "COMPONENT", "id": "R38", "ticket": 118}||{"layerId": 2, "x": 1435, "y": 580, "angle": 180, "attrs": {"DeviceName": "{\"name\": \"150k\"}"}}|
+{"type": "ATTR", "id": "R38-label", "ticket": 119}||{"parentId": "R38", "key": "Designator", "value": "R38"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"R38\", \"2\", \"p2\"]", "ticket": 120}||{"padNet": "$4N7"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"R38\", \"1\", \"p1\"]", "ticket": 121}||{"padNet": "GND"}|
+{"type": "COMPONENT", "id": "R39", "ticket": 122}||{"layerId": 2, "x": 2405, "y": 400, "angle": 270, "attrs": {"DeviceName": "{\"name\": \"10k\"}"}}|
+{"type": "ATTR", "id": "R39-label", "ticket": 123}||{"parentId": "R39", "key": "Designator", "value": "R39"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"R39\", \"2\", \"p2\"]", "ticket": 124}||{"padNet": "VCC_5V_2"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"R39\", \"1\", \"p1\"]", "ticket": 125}||{"padNet": "$4N18"}|
+{"type": "COMPONENT", "id": "D1", "ticket": 126}||{"layerId": 1, "x": 769.8398, "y": 826.3772, "angle": 90, "attrs": {"DeviceName": "{\"name\": \"RCLAMP2431T\"}"}}|
+{"type": "ATTR", "id": "D1-label", "ticket": 127}||{"parentId": "D1", "key": "Designator", "value": "D1"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"D1\", \"1\", \"p1\"]", "ticket": 128}||{"padNet": "GND"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"D1\", \"2\", \"p2\"]", "ticket": 129}||{"padNet": "GMSL_COAXIAL"}|
+{"type": "COMPONENT", "id": "D3", "ticket": 130}||{"layerId": 1, "x": 1780, "y": 826.3, "angle": 90, "attrs": {"DeviceName": "{\"name\": \"RCLAMP2431T\"}"}}|
+{"type": "ATTR", "id": "D3-label", "ticket": 131}||{"parentId": "D3", "key": "Designator", "value": "D3"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"D3\", \"1\", \"p1\"]", "ticket": 132}||{"padNet": "GND"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"D3\", \"2\", \"p2\"]", "ticket": 133}||{"padNet": "GMSL_COAXIAL_2"}|
+{"type": "COMPONENT", "id": "C20", "ticket": 134}||{"layerId": 1, "x": 980, "y": 768.1102, "angle": -90, "attrs": {"DeviceName": "{\"name\": \"GRM155R71H104KE14D\"}"}}|
+{"type": "ATTR", "id": "C20-label", "ticket": 135}||{"parentId": "C20", "key": "Designator", "value": "C20"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C20\", \"2\", \"p2\"]", "ticket": 136}||{"padNet": "SIO_P"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C20\", \"1\", \"p1\"]", "ticket": 137}||{"padNet": "GMSL_COAXIAL"}|
+{"type": "COMPONENT", "id": "C44", "ticket": 138}||{"layerId": 1, "x": 2000, "y": 768.1102, "angle": -90, "attrs": {"DeviceName": "{\"name\": \"100nF/50V\"}"}}|
+{"type": "ATTR", "id": "C44-label", "ticket": 139}||{"parentId": "C44", "key": "Designator", "value": "C44"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C44\", \"2\", \"p2\"]", "ticket": 140}||{"padNet": "SIO_P_2"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C44\", \"1\", \"p1\"]", "ticket": 141}||{"padNet": "GMSL_COAXIAL_2"}|
+{"type": "COMPONENT", "id": "C3", "ticket": 142}||{"layerId": 1, "x": 190, "y": 435, "angle": -90, "attrs": {"DeviceName": "{\"name\": \"HGC0402R5106M100NTEJ\"}"}}|
+{"type": "ATTR", "id": "C3-label", "ticket": 143}||{"parentId": "C3", "key": "Designator", "value": "C3"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C3\", \"2\", \"p2\"]", "ticket": 144}||{"padNet": "VCC_5V"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C3\", \"1\", \"p1\"]", "ticket": 145}||{"padNet": "GND"}|
+{"type": "COMPONENT", "id": "C5", "ticket": 146}||{"layerId": 1, "x": 320, "y": 630, "angle": 90, "attrs": {"DeviceName": "{\"name\": \"22uF/25V\"}"}}|
+{"type": "ATTR", "id": "C5-label", "ticket": 147}||{"parentId": "C5", "key": "Designator", "value": "C5"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C5\", \"2\", \"p2\"]", "ticket": 148}||{"padNet": "GND"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C5\", \"1\", \"p1\"]", "ticket": 149}||{"padNet": "VCC_12V"}|
+{"type": "COMPONENT", "id": "C10", "ticket": 150}||{"layerId": 2, "x": 145.003, "y": 520, "angle": 270, "attrs": {"DeviceName": "{\"name\": \"HGC0402R5106M100NTEJ\"}"}}|
+{"type": "ATTR", "id": "C10-label", "ticket": 151}||{"parentId": "C10", "key": "Designator", "value": "C10"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C10\", \"2\", \"p2\"]", "ticket": 152}||{"padNet": "VCC_5V"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C10\", \"1\", \"p1\"]", "ticket": 153}||{"padNet": "GND"}|
+{"type": "COMPONENT", "id": "C11", "ticket": 154}||{"layerId": 2, "x": 240, "y": 670, "angle": 90, "attrs": {"DeviceName": "{\"name\": \"HGC0402R5106M100NTEJ\"}"}}|
+{"type": "ATTR", "id": "C11-label", "ticket": 155}||{"parentId": "C11", "key": "Designator", "value": "C11"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C11\", \"2\", \"p2\"]", "ticket": 156}||{"padNet": "VDD_1V0"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C11\", \"1\", \"p1\"]", "ticket": 157}||{"padNet": "GND"}|
+{"type": "COMPONENT", "id": "C12", "ticket": 158}||{"layerId": 2, "x": 422.1, "y": 321.8898, "angle": 0, "attrs": {"DeviceName": "{\"name\": \"HGC0402R5106M100NTEJ\"}"}}|
+{"type": "ATTR", "id": "C12-label", "ticket": 159}||{"parentId": "C12", "key": "Designator", "value": "C12"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C12\", \"2\", \"p2\"]", "ticket": 160}||{"padNet": "VCC_5V"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C12\", \"1\", \"p1\"]", "ticket": 161}||{"padNet": "GND"}|
+{"type": "COMPONENT", "id": "C13", "ticket": 162}||{"layerId": 2, "x": 537.1, "y": 566.8898, "angle": 90, "attrs": {"DeviceName": "{\"name\": \"HGC0402R5106M100NTEJ\"}"}}|
+{"type": "ATTR", "id": "C13-label", "ticket": 163}||{"parentId": "C13", "key": "Designator", "value": "C13"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C13\", \"2\", \"p2\"]", "ticket": 164}||{"padNet": "VDD_1V8"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C13\", \"1\", \"p1\"]", "ticket": 165}||{"padNet": "GND"}|
+{"type": "COMPONENT", "id": "C14", "ticket": 166}||{"layerId": 2, "x": 980, "y": 785, "angle": 270, "attrs": {"DeviceName": "{\"name\": \"CL05B103KB5NNNC\"}"}}|
+{"type": "ATTR", "id": "C14-label", "ticket": 167}||{"parentId": "C14", "key": "Designator", "value": "C14"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C14\", \"2\", \"p2\"]", "ticket": 168}||{"padNet": "AVDD_1V8"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C14\", \"1\", \"p1\"]", "ticket": 169}||{"padNet": "GND"}|
+{"type": "COMPONENT", "id": "C16", "ticket": 170}||{"layerId": 2, "x": 930, "y": 643.1102, "angle": 90, "attrs": {"DeviceName": "{\"name\": \"CL05B103KB5NNNC\"}"}}|
+{"type": "ATTR", "id": "C16-label", "ticket": 171}||{"parentId": "C16", "key": "Designator", "value": "C16"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C16\", \"2\", \"p2\"]", "ticket": 172}||{"padNet": "VDD_1V0"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C16\", \"1\", \"p1\"]", "ticket": 173}||{"padNet": "GND"}|
+{"type": "COMPONENT", "id": "C17", "ticket": 174}||{"layerId": 2, "x": 880, "y": 643.1102, "angle": 90, "attrs": {"DeviceName": "{\"name\": \"CL05B103KB5NNNC\"}"}}|
+{"type": "ATTR", "id": "C17-label", "ticket": 175}||{"parentId": "C17", "key": "Designator", "value": "C17"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C17\", \"2\", \"p2\"]", "ticket": 176}||{"padNet": "VDD_1V8"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C17\", \"1\", \"p1\"]", "ticket": 177}||{"padNet": "GND"}|
+{"type": "COMPONENT", "id": "C18", "ticket": 178}||{"layerId": 2, "x": 1030, "y": 643.1102, "angle": 270, "attrs": {"DeviceName": "{\"name\": \"GRM155R71H104KE14D\"}"}}|
+{"type": "ATTR", "id": "C18-label", "ticket": 179}||{"parentId": "C18", "key": "Designator", "value": "C18"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C18\", \"2\", \"p2\"]", "ticket": 180}||{"padNet": "GND"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C18\", \"1\", \"p1\"]", "ticket": 181}||{"padNet": "$3N48"}|
+{"type": "COMPONENT", "id": "C21", "ticket": 182}||{"layerId": 2, "x": 980, "y": 643.1102, "angle": 270, "attrs": {"DeviceName": "{\"name\": \"HGC0402R5106M100NTEJ\"}"}}|
+{"type": "ATTR", "id": "C21-label", "ticket": 183}||{"parentId": "C21", "key": "Designator", "value": "C21"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C21\", \"2\", \"p2\"]", "ticket": 184}||{"padNet": "GND"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C21\", \"1\", \"p1\"]", "ticket": 185}||{"padNet": "$3N48"}|
+{"type": "COMPONENT", "id": "C23", "ticket": 186}||{"layerId": 2, "x": 1030, "y": 500, "angle": 0, "attrs": {"DeviceName": "{\"name\": \"GRM155R71H104KE14D\"}"}}|
+{"type": "ATTR", "id": "C23-label", "ticket": 187}||{"parentId": "C23", "key": "Designator", "value": "C23"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C23\", \"2\", \"p2\"]", "ticket": 188}||{"padNet": "GMSL_RESET_N"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C23\", \"1\", \"p1\"]", "ticket": 189}||{"padNet": "GND"}|
+{"type": "COMPONENT", "id": "C24", "ticket": 190}||{"layerId": 1, "x": 1140, "y": 745, "angle": 180, "attrs": {"DeviceName": "{\"name\": \"18pF/16V\"}"}}|
+{"type": "ATTR", "id": "C24-label", "ticket": 191}||{"parentId": "C24", "key": "Designator", "value": "C24"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C24\", \"2\", \"p2\"]", "ticket": 192}||{"padNet": "GND"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C24\", \"1\", \"p1\"]", "ticket": 193}||{"padNet": "$3N30"}|
+{"type": "COMPONENT", "id": "C27", "ticket": 194}||{"layerId": 1, "x": 1345, "y": 435, "angle": -90, "attrs": {"DeviceName": "{\"name\": \"10uF/10V\"}"}}|
+{"type": "ATTR", "id": "C27-label", "ticket": 195}||{"parentId": "C27", "key": "Designator", "value": "C27"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C27\", \"2\", \"p2\"]", "ticket": 196}||{"padNet": "VCC_5V_2"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C27\", \"1\", \"p1\"]", "ticket": 197}||{"padNet": "GND"}|
+{"type": "COMPONENT", "id": "C29", "ticket": 198}||{"layerId": 1, "x": 1410, "y": 515, "angle": 180, "attrs": {"DeviceName": "{\"name\": \"22uF/25V\"}"}}|
+{"type": "ATTR", "id": "C29-label", "ticket": 199}||{"parentId": "C29", "key": "Designator", "value": "C29"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C29\", \"2\", \"p2\"]", "ticket": 200}||{"padNet": "GND"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C29\", \"1\", \"p1\"]", "ticket": 201}||{"padNet": "VCC_12V_2"}|
+{"type": "COMPONENT", "id": "C34", "ticket": 202}||{"layerId": 2, "x": 1275, "y": 520, "angle": 270, "attrs": {"DeviceName": "{\"name\": \"10uF/10V\"}"}}|
+{"type": "ATTR", "id": "C34-label", "ticket": 203}||{"parentId": "C34", "key": "Designator", "value": "C34"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C34\", \"2\", \"p2\"]", "ticket": 204}||{"padNet": "VCC_5V_2"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C34\", \"1\", \"p1\"]", "ticket": 205}||{"padNet": "GND"}|
+{"type": "COMPONENT", "id": "C35", "ticket": 206}||{"layerId": 2, "x": 1370, "y": 670, "angle": 90, "attrs": {"DeviceName": "{\"name\": \"10uF/10V\"}"}}|
+{"type": "ATTR", "id": "C35-label", "ticket": 207}||{"parentId": "C35", "key": "Designator", "value": "C35"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C35\", \"2\", \"p2\"]", "ticket": 208}||{"padNet": "VDD_1V0_2"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C35\", \"1\", \"p1\"]", "ticket": 209}||{"padNet": "GND"}|
+{"type": "COMPONENT", "id": "C36", "ticket": 210}||{"layerId": 2, "x": 2290, "y": 405, "angle": 0, "attrs": {"DeviceName": "{\"name\": \"10uF/10V\"}"}}|
+{"type": "ATTR", "id": "C36-label", "ticket": 211}||{"parentId": "C36", "key": "Designator", "value": "C36"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C36\", \"2\", \"p2\"]", "ticket": 212}||{"padNet": "VCC_5V_2"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C36\", \"1\", \"p1\"]", "ticket": 213}||{"padNet": "GND"}|
+{"type": "COMPONENT", "id": "C37", "ticket": 214}||{"layerId": 2, "x": 2405, "y": 650, "angle": 90, "attrs": {"DeviceName": "{\"name\": \"10uF/10V\"}"}}|
+{"type": "ATTR", "id": "C37-label", "ticket": 215}||{"parentId": "C37", "key": "Designator", "value": "C37"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C37\", \"2\", \"p2\"]", "ticket": 216}||{"padNet": "VDD_1V8_2"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C37\", \"1\", \"p1\"]", "ticket": 217}||{"padNet": "GND"}|
+{"type": "COMPONENT", "id": "C38", "ticket": 218}||{"layerId": 2, "x": 2000, "y": 785, "angle": 270, "attrs": {"DeviceName": "{\"name\": \"10nF/50V\"}"}}|
+{"type": "ATTR", "id": "C38-label", "ticket": 219}||{"parentId": "C38", "key": "Designator", "value": "C38"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C38\", \"2\", \"p2\"]", "ticket": 220}||{"padNet": "AVDD_1V8_2"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C38\", \"1\", \"p1\"]", "ticket": 221}||{"padNet": "GND"}|
+{"type": "COMPONENT", "id": "C40", "ticket": 222}||{"layerId": 2, "x": 1950, "y": 643.1102, "angle": 90, "attrs": {"DeviceName": "{\"name\": \"10nF/50V\"}"}}|
+{"type": "ATTR", "id": "C40-label", "ticket": 223}||{"parentId": "C40", "key": "Designator", "value": "C40"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C40\", \"2\", \"p2\"]", "ticket": 224}||{"padNet": "VDD_1V0_2"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C40\", \"1\", \"p1\"]", "ticket": 225}||{"padNet": "GND"}|
+{"type": "COMPONENT", "id": "C41", "ticket": 226}||{"layerId": 2, "x": 1900, "y": 643.1102, "angle": 90, "attrs": {"DeviceName": "{\"name\": \"10nF/50V\"}"}}|
+{"type": "ATTR", "id": "C41-label", "ticket": 227}||{"parentId": "C41", "key": "Designator", "value": "C41"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C41\", \"2\", \"p2\"]", "ticket": 228}||{"padNet": "VDD_1V8_2"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C41\", \"1\", \"p1\"]", "ticket": 229}||{"padNet": "GND"}|
+{"type": "COMPONENT", "id": "C42", "ticket": 230}||{"layerId": 2, "x": 2000, "y": 643.1102, "angle": 270, "attrs": {"DeviceName": "{\"name\": \"100nF/50V\"}"}}|
+{"type": "ATTR", "id": "C42-label", "ticket": 231}||{"parentId": "C42", "key": "Designator", "value": "C42"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C42\", \"2\", \"p2\"]", "ticket": 232}||{"padNet": "GND"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C42\", \"1\", \"p1\"]", "ticket": 233}||{"padNet": "$5N48"}|
+{"type": "COMPONENT", "id": "C45", "ticket": 234}||{"layerId": 2, "x": 2050, "y": 643.1102, "angle": 270, "attrs": {"DeviceName": "{\"name\": \"10uF/10V\"}"}}|
+{"type": "ATTR", "id": "C45-label", "ticket": 235}||{"parentId": "C45", "key": "Designator", "value": "C45"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C45\", \"2\", \"p2\"]", "ticket": 236}||{"padNet": "GND"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C45\", \"1\", \"p1\"]", "ticket": 237}||{"padNet": "$5N48"}|
+{"type": "COMPONENT", "id": "C47", "ticket": 238}||{"layerId": 2, "x": 2050, "y": 498.1102, "angle": 0, "attrs": {"DeviceName": "{\"name\": \"100nF/50V\"}"}}|
+{"type": "ATTR", "id": "C47-label", "ticket": 239}||{"parentId": "C47", "key": "Designator", "value": "C47"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C47\", \"2\", \"p2\"]", "ticket": 240}||{"padNet": "GMSL_RESET_N_2"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C47\", \"1\", \"p1\"]", "ticket": 241}||{"padNet": "GND"}|
+{"type": "COMPONENT", "id": "C48", "ticket": 242}||{"layerId": 1, "x": 2160, "y": 745, "angle": 180, "attrs": {"DeviceName": "{\"name\": \"18pF/16V\"}"}}|
+{"type": "ATTR", "id": "C48-label", "ticket": 243}||{"parentId": "C48", "key": "Designator", "value": "C48"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C48\", \"2\", \"p2\"]", "ticket": 244}||{"padNet": "GND"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"C48\", \"1\", \"p1\"]", "ticket": 245}||{"padNet": "$5N30"}|
+{"type": "COMPONENT", "id": "L1", "ticket": 246}||{"layerId": 1, "x": 325, "y": 385, "angle": 180, "attrs": {"DeviceName": "{\"name\": \"MWSA0402S-100MT\"}"}}|
+{"type": "ATTR", "id": "L1-label", "ticket": 247}||{"parentId": "L1", "key": "Designator", "value": "L1"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"L1\", \"1\", \"p1\"]", "ticket": 248}||{"padNet": "VCC_5V"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"L1\", \"2\", \"p2\"]", "ticket": 249}||{"padNet": "$2N36"}|
+{"type": "COMPONENT", "id": "L5", "ticket": 250}||{"layerId": 1, "x": 1480, "y": 385, "angle": 180, "attrs": {"DeviceName": "{\"name\": \"MWSA0402S-100MT\"}"}}|
+{"type": "ATTR", "id": "L5-label", "ticket": 251}||{"parentId": "L5", "key": "Designator", "value": "L5"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"L5\", \"1\", \"p1\"]", "ticket": 252}||{"padNet": "VCC_5V_2"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"L5\", \"2\", \"p2\"]", "ticket": 253}||{"padNet": "$4N36"}|
+{"type": "COMPONENT", "id": "X1", "ticket": 254}||{"layerId": 1, "x": 1185, "y": 840, "angle": 0, "attrs": {"DeviceName": "{\"name\": \"0122M4-25.000F10DTNLL\"}"}}|
+{"type": "ATTR", "id": "X1-label", "ticket": 255}||{"parentId": "X1", "key": "Designator", "value": "X1"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"X1\", \"1\", \"p1\"]", "ticket": 256}||{"padNet": "$3N30"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"X1\", \"2\", \"p2\"]", "ticket": 257}||{"padNet": "GND"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"X1\", \"3\", \"p3\"]", "ticket": 258}||{"padNet": "$3N31"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"X1\", \"4\", \"p4\"]", "ticket": 259}||{"padNet": "GND"}|
+{"type": "COMPONENT", "id": "X2", "ticket": 260}||{"layerId": 1, "x": 2205, "y": 840, "angle": 0, "attrs": {"DeviceName": "{\"name\": \"0122M4-25.000F10DTNLL\"}"}}|
+{"type": "ATTR", "id": "X2-label", "ticket": 261}||{"parentId": "X2", "key": "Designator", "value": "X2"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"X2\", \"1\", \"p1\"]", "ticket": 262}||{"padNet": "$5N30"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"X2\", \"2\", \"p2\"]", "ticket": 263}||{"padNet": "GND"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"X2\", \"3\", \"p3\"]", "ticket": 264}||{"padNet": "$5N31"}|
+{"type": "PAD_NET", "id": "[\"PAD_NET\", \"X2\", \"4\", \"p4\"]", "ticket": 265}||{"padNet": "GND"}|

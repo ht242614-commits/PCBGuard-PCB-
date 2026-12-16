@@ -1,0 +1,6 @@
+{
+  "kind": "pins",
+  "basis": "B 路 TPS62067 的 EN、AVIN、PVIN 应与 C27 正端使用同一条 B 路 5 V 网络。6 脚是 PG，单独核对其与 U8 使能的连接。",
+  "ref": "U7",
+  "pins": {"5":"VCC_5V_2", "7":"VCC_5V_2", "8":"VCC_5V_2"}
+}

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PCBGuard · 电源排查工作台</title>
+<style>
+:root{--ink:#162c3c;--muted:#627587;--line:#dbe5ea;--green:#007b68;--bg:#f2f6f7}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 'Microsoft YaHei',system-ui,sans-serif}header{background:#102a3b;color:white;padding:20px max(24px,4vw)}header strong{font-size:23px;letter-spacing:-1px}header strong span{color:#69e8bf}header small{display:block;color:#c0d0dc}main{max-width:1480px;margin:auto;padding:24px 3vw}h1{font-size:28px;line-height:1.3;margin:0 0 10px}h2{font-size:19px;margin:0 0 12px}h3{font-size:15px;margin:12px 0 5px}p{margin:6px 0}button,select,input{font:inherit}button{border:1px solid #b7cbd2;border-radius:7px;background:white;padding:7px 12px;color:var(--ink);cursor:pointer}button:hover{border-color:var(--green);color:var(--green)}button.primary{background:var(--green);color:white;border-color:var(--green)}button:disabled{opacity:.5;cursor:default}select,input{max-width:100%;min-width:0;border:1px solid #b7cbd2;border-radius:6px;background:white;padding:7px 9px;color:var(--ink)}.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:14px 0}.toolbar>label{display:flex;gap:7px;align-items:center}.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}.card{background:white;border:1px solid var(--line);border-radius:12px;padding:22px;min-width:0;margin-bottom:18px}.muted,small{color:var(--muted);font-size:13px}.notice{border-left:4px solid #ce8724;background:#fff5e3;padding:10px 14px;font-size:13px;margin:12px 0}.tag{display:inline-block;border-radius:5px;background:#e5f5ef;color:#006b57;font-size:12px;padding:2px 7px;margin:3px}.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}.fact{background:#f0f5f7;padding:10px;border-radius:7px}.fact b{display:block;font:700 21px Consolas,monospace}.flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px;margin:12px 0}.flow span{background:#eaf4f0;border:1px solid #cee3da;padding:6px 10px;border-radius:6px}.form{display:grid;grid-template-columns:1fr 1fr;gap:12px}.form label{display:flex;flex-direction:column;gap:4px;font-size:13px}.form .check{flex-direction:row;align-items:center}.form input[type=checkbox]{width:18px;height:18px}.reading{display:grid;grid-template-columns:1.15fr 1.3fr .8fr 60px;gap:7px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px}.reading select{font:12px Consolas,monospace}.reading button{padding:5px}.reading input{width:100%}.result{border-left:4px solid var(--green);background:#edf8f4;padding:16px;border-radius:5px}.result.stop{border-color:#c36a28;background:#fff2e6}.result h2{margin:4px 0 8px}.code{font:12px Consolas,monospace;color:var(--muted)}#map{width:100%;height:370px;display:block;background:#102a3b;border-radius:8px;touch-action:none}.map-label{font:12px Consolas,monospace;fill:#c5d8de}.part{cursor:pointer}.detail{background:#f0f5f7;border-radius:7px;padding:12px;margin:12px 0;font-size:13px;overflow-wrap:anywhere}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.stage{font-size:12px}a{color:var(--green)}.error{color:#a33728;white-space:pre-wrap}.hidden{display:none}ol{padding-left:23px}li{margin-bottom:5px}#log{font-size:13px}.timeline{display:flex;flex-wrap:wrap;gap:6px}.timeline button[aria-pressed=true]{background:#123e50;color:white}footer{font-size:12px;color:var(--muted);padding:0 3vw 30px;max-width:1480px;margin:auto}details{margin-top:12px}summary{cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:anywhere}.wide{grid-column:1/-1}@media(max-width:850px){.grid{grid-template-columns:1fr}.card{padding:16px}main{padding:18px 12px}.facts{grid-template-columns:1fr 1fr 1fr}.fact b{font-size:17px}#map{height:300px}.reading{grid-template-columns:1fr 1fr .7fr 50px;font-size:12px}h1{font-size:24px}.form{grid-template-columns:1fr}header{padding:15px}.toolbar{align-items:stretch}.toolbar>label{max-width:100%}select{max-width:100%}}
+</style>
+<header><strong>PCB<span>Guard</span></strong><small>工程网络 → 电源参数 → 板上测点 → 实测分支 → 同工况复验</small></header>
+<main>
+<h1>电源排查工作台</h1><p class="muted">先知道该测哪里，再根据读数决定下一步。所有数值单位为 V；切换阶段不会沿用上一阶段读数。</p>
+<div id="offline" class="notice hidden">当前是离线预览，电源与地图可以查看。动态诊断请运行 <code>python -X utf8 power_demo.py --serve</code>，再打开 <a href="http://127.0.0.1:8765/">本机工作台</a>。</div>
+<div class="toolbar"><label>板卡 <select id="board"></select></label><label>电源 <select id="rail"></select></label><button id="fresh">新建测量记录</button><button id="export">导出 JSON</button><button id="import">导入 JSON</button><input class="hidden" id="file" type="file" accept=".json,application/json"></div>
+<div id="notice" class="notice"></div>
+<div class="toolbar"><label>案例重放 <select id="scenario"><option value="">选择历史记录或模拟场景</option></select></label><button id="load">载入场景</button><span id="source" class="tag"></span></div>
+<div class="grid"><section>
+<div class="card"><h2>从工程读到的电源</h2><div id="topology"></div><div id="facts" class="facts"></div><p id="formula"></p><p id="rail-warning" class="error"></p><details><summary>型号依据与识别范围</summary><p id="basis"></p><p id="unsupported"></p><p id="boundary" class="muted"></p></details></div>
+<div class="card"><div class="row"><h2>测量阶段</h2><button id="stage-new">添加修复后阶段</button></div><div class="timeline" id="stages"></div><p class="muted">历史阶段保留原始读数。试算时复制为模拟阶段；新阶段需重新填写工况和读数。</p><div class="toolbar"><button id="copy">复制为模拟阶段</button><label>阶段名称 <input id="stage-label" maxlength="80"></label></div>
+<div class="form">
+<label>板卡版本 / 板号<input id="version" placeholder="例如：12-12交付版，板1" maxlength="160"></label>
+<label>负载状态<input id="load-state" placeholder="例如：未接摄像头" maxlength="160"></label>
+<label>供电状态<select id="power-state"><option value="unknown">尚未确认</option><option value="off">断电</option><option value="startup">启动过程</option><option value="steady">稳定上电</option></select></label>
+<label>当前焦味 / 冒烟 / 异常发热<select id="hazard"><option value="unknown">尚未确认</option><option value="clear">当前未发现（需实际核对）</option><option value="active">当前存在，停止上电</option></select></label>
+<label class="check"><input type="checkbox" id="ground"> 已核对参考地与黑表笔位置</label>
+<label>目标功能复测<select id="function"><option value="unknown">未验证</option><option value="fail">仍失败</option><option value="pass">已实际验证通过</option></select></label>
+<label class="wide">本阶段前做了什么修改<input id="action" placeholder="填实际动作；未操作则留空" maxlength="300"></label>
+</div><h3>本阶段读数</h3><div id="readings"></div><p class="muted">留空表示未测。0 表示确实测到 0 V；两者会得到不同的排查步骤。</p><div class="toolbar"><button class="primary" id="analyze">根据当前读数分析</button><span id="save-state" class="muted">记录只在本页内存中，离开前可导出。</span></div><p id="error" class="error" role="alert"></p></div>
+<div class="card"><h2>下一步与判断依据</h2><div id="result" aria-live="polite"><p class="muted">填写工况和已有读数，点击分析。</p></div></div>
+</section><aside>
+<div class="card"><h2>测点定位</h2><p class="muted">按实际 PCB 器件坐标投影。圆点表示器件中心，脚号请按原工程确认；虚线为底层器件。此图省略布线及封装外形。</p><div class="toolbar"><label>显示 <select id="layer"><option value="all">双面顶视</option><option value="1">顶层</option><option value="2">底层</option></select></label><label>测量项目 <select id="probe"></select></label></div><svg id="map" viewBox="0 0 700 370" role="img" aria-label="PCB器件中心与测点定位图"></svg><div class="detail" id="probe-detail"></div><p id="ground-note" class="muted"></p><p class="muted">器件网络匹配只支持工程对应关系；实物断线、虚焊和返修飞线仍需独立核对。</p></div>
+<div class="card"><h2>本次记录</h2><div id="log"></div><details><summary>怎样保存并在 Codex 中继续</summary><ol><li>点击“导出 JSON”保存当前阶段和之前的阶段。</li><li>把记录路径告诉 Codex，要求使用 <code>$pcbguard</code> 继续排查。</li><li>也可运行 <code>python -X utf8 power_demo.py --session 记录.json</code> 重放。</li></ol><p class="muted">诊断规则由本机 Python 执行；页面不调用外部模型或上传测量数据。</p></details></div>
+</aside></div></main>
+<footer>±5% 为排查窗口，不是整板验收精度。程序辅助缩小范围，当前版本不会自动认定唯一故障元件。云台板数据来自 gridinwork 的开源工程，适用 CERN-OHL-P-2.0，原作者注明未制板；见仓库来源记录。</footer>
+<script id="data" type="application/json">__POWER_DATA__</script>
+<script>
+'use strict';
+const DATA=JSON.parse(document.getElementById('data').textContent), $=id=>document.getElementById(id), SOURCE={user:'用户填写 · 未经程序代测',historical:'历史记录重放',simulation:'模拟验证 · 非实测'};
+let board=DATA.boards[0],rail=board.rails[0],session,selected='',latest=null,requestNo=0;
+const clone=x=>JSON.parse(JSON.stringify(x));
+const stage=()=>session.stages.find(s=>s.id===session.active_stage);
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const option=(value,label)=>`<option value="${esc(value)}">${esc(label)}</option>`;
+const blank=(id,label,source='user')=>({id,label,source,context:{board_version:'',load:'',ground_verified:false,power_state:'unknown',hazard:'unknown',functional:'unknown'},readings:{},action:''});
+function invalidate(){latest=null;requestNo++;$('result').innerHTML='<p class="muted">记录已改变，请重新分析。</p>';$('error').textContent='';}
+function fresh(){session={schema:1,board_id:board.id,rail_id:rail.id,stages:[blank('initial','本次测量')],active_stage:'initial'};invalidate();render();}
+function fillSelectors(){
+ $('board').innerHTML=DATA.boards.map(b=>b.rails.length?option(b.id,b.title):`<option disabled>${esc(b.title)} · 无支持电源</option>`).join('');$('board').value=board.id;
+ $('rail').innerHTML=board.rails.map(r=>option(r.id,`${r.id} · ${r.roles.output.net} · ${r.expected_v.toFixed(3)} V`)).join('');$('rail').value=rail?.id||'';
+}
+function render(){
+ fillSelectors();$('notice').textContent=board.notice||'用户提供的工程，测量前核对版本与实物。';
+ $('source').textContent=SOURCE[stage().source];
+ $('topology').innerHTML=`<div class="flow"><span>${esc(Object.entries(rail.roles).filter(([k])=>k.startsWith('vin')).map(([,v])=>v.net).filter((v,i,a)=>a.indexOf(v)===i).join(' / '))}</span>→<span>${esc(rail.id)} / ${esc(rail.model)}</span>→<span>${esc(rail.inductor)}</span>→<span>${esc(rail.roles.output.net)}</span></div>`;
+ $('facts').innerHTML=`<div class="fact"><small>设计标称值</small><b>${rail.expected_v.toFixed(3)} V</b></div><div class="fact"><small>参考 FB</small><b>${rail.spec.reference_v} V</b></div><div class="fact"><small>推荐输入</small><b>${rail.spec.vin_min_v}–${rail.spec.vin_max_v} V</b></div>`;
+ $('formula').textContent=`Vout = ${rail.spec.reference_v} × (1 + ${rail.upper} / ${rail.lower}) = ${rail.spec.reference_v} × (1 + ${(rail.upper_ohm/1000).toFixed(2)}k / ${(rail.lower_ohm/1000).toFixed(2)}k) ≈ ${rail.expected_v.toFixed(4)} V`;
+ $('rail-warning').textContent=rail.warnings.join(' ');
+ $('basis').innerHTML=`${esc(rail.spec.basis)} <a target="_blank" rel="noreferrer" href="${esc(rail.spec.url)}">芯片手册</a><p>${esc(rail.screen_basis)}</p>`;
+ $('unsupported').textContent=`未完成拓扑 ${board.issues.length} 项；不支持的 U 位号 ${board.unknown.map(x=>x.ref+' '+x.model).join('、')||'无'}。`;
+ if(board.issues.length)$('unsupported').textContent+=' '+board.issues.map(x=>x.ref+': '+x.reason).join('；');
+ $('boundary').textContent=board.boundary;
+ $('stages').innerHTML=session.stages.map(s=>`<button class="stage" data-id="${esc(s.id)}" aria-pressed="${s.id===session.active_stage}">${esc(s.label)}</button>`).join('');
+ $('stages').querySelectorAll('button').forEach(b=>b.onclick=()=>{session.active_stage=b.dataset.id;invalidate();render();analyze();});
+ const s=stage(),locked=s.source==='historical';
+ for(const [id,key] of [['version','board_version'],['load-state','load'],['power-state','power_state'],['hazard','hazard'],['function','functional']]){$(id).value=s.context[key];$(id).disabled=locked;}
+ $('ground').checked=s.context.ground_verified;$('ground').disabled=locked;$('action').value=s.action;$('action').disabled=locked;$('stage-label').value=s.label;$('stage-label').disabled=locked;
+ $('readings').innerHTML=Object.entries(rail.roles).map(([key,r])=>{const row=s.readings[key];return `<div class="reading" data-role="${key}"><label for="val-${key}">${esc(r.label)}</label><select class="point" aria-label="${esc(r.label)}测点">${r.points.map(p=>option(p,p)).join('')}</select><input id="val-${key}" class="voltage" type="number" step="any" min="-1" max="100" placeholder="未测" value="${row?esc(row.voltage_v):''}" aria-label="${esc(r.label)}电压"><button class="locate" type="button">定位</button></div>`}).join('');
+ $('readings').querySelectorAll('.reading').forEach(el=>{const key=el.dataset.role,row=s.readings[key];if(row)el.querySelector('.point').value=row.point;for(const input of el.querySelectorAll('input,select')){input.disabled=locked;input.oninput=()=>{invalidate();readForm();draw();};}el.querySelector('.locate').onclick=()=>{selected=el.querySelector('.point').value;$('probe').value=key;draw();};});
+ $('probe').innerHTML=Object.entries(rail.roles).map(([key,r])=>option(key,r.label+' · '+r.points[0])).join('');
+ selected=rail.roles.output.points[0];$('probe').value='output';draw();renderLog();
+}
+function readForm(){
+ const s=stage();if(s.source==='historical')return;
+ for(const [id,key] of [['version','board_version'],['load-state','load'],['power-state','power_state'],['hazard','hazard'],['function','functional']])s.context[key]=$(id).value;
+ s.context.ground_verified=$('ground').checked;s.action=$('action').value;s.label=$('stage-label').value||'未命名阶段';
+ s.readings={};for(const el of $('readings').querySelectorAll('.reading')){const text=el.querySelector('.voltage').value;if(text!=='')s.readings[el.dataset.role]={voltage_v:Number(text),point:el.querySelector('.point').value,recorded_at:new Date().toISOString()};}
+ renderLog();
+}
+function renderLog(){
+ $('log').innerHTML=`<p><b>${esc(stage().label)}</b> · ${esc(SOURCE[stage().source])}</p><p>板卡 ${esc(session.board_id)} / ${esc(session.rail_id)}</p><p>${esc(stage().context.board_version||'版本未填')} · ${esc(stage().context.load||'负载未填')}</p><p>${Object.entries(stage().readings).map(([k,v])=>`${esc(v.point)} = <b>${esc(v.voltage_v)} V</b>`).join('<br>')||'本阶段尚无读数'}</p><p class="muted">${esc(stage().action)}</p>`;
+}
+function draw(){
+ const svg=$('map'),layer=$('layer').value,entries=Object.entries(board.parts).filter(([,p])=>Number.isFinite(p.x)&&Number.isFinite(p.y));
+ if(!entries.length){svg.innerHTML='';$('probe-detail').textContent='工程没有器件位置，无法定位。';return;}
+ const xs=entries.map(([,p])=>p.x),ys=entries.map(([,p])=>p.y),x0=Math.min(...xs),y0=Math.min(...ys),scale=Math.min(640/(Math.max(...xs)-x0||1),305/(Math.max(...ys)-y0||1));
+ const project=p=>[30+(p.x-x0)*scale,338-(p.y-y0)*scale],targetRef=selected.split('.')[0],nets=new Set(Object.values(rail.roles).map(x=>x.net));
+ const visible=entries.filter(([,p])=>layer==='all'||String(p.layer)===layer);
+ svg.innerHTML=visible.map(([ref,p])=>{const [x,y]=project(p),focused=ref===targetRef,related=Object.values(p.pins).some(n=>nets.has(n)),color=focused?'#ffbf5e':related?'#6ce3bd':'#426478';return `<g class="part" data-ref="${esc(ref)}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${focused?10:related?5:3}" fill="${color}" ${p.layer===2?'stroke="white" stroke-dasharray="2 2"':''}/>${related||focused?`<text class="map-label" x="${(x+7).toFixed(1)}" y="${(y-7).toFixed(1)}">${esc(ref)}</text>`:''}<title>${esc(ref)} · ${esc(p.name)}</title></g>`}).join('');
+ svg.querySelectorAll('.part').forEach(g=>g.onclick=()=>{const ref=g.dataset.ref,point=Object.values(rail.roles).flatMap(r=>r.points).find(p=>p.startsWith(ref+'.'));if(point){selected=point;draw();}else $('probe-detail').textContent=ref+'：非本电源的候选测点。';});
+ const pos=rail.locations[selected],p=board.parts[targetRef],n=Object.values(rail.roles).find(r=>r.points.includes(selected))?.net;
+ $('probe-detail').innerHTML=`<b>${esc(selected)}</b> · ${esc(n)}<br>${pos&&Number.isFinite(pos.x)?`原始坐标 (${pos.x}, ${pos.y})，${pos.layer===1?'顶层':pos.layer===2?'底层':'层 '+pos.layer}；${esc(pos.precision)}`:'没有可用位置'}<br>${pos?.matched?'原理图与 PCB 此脚网名匹配':'此脚网络不匹配或缺失，先核对工程'}${p&&layer!=='all'&&String(p.layer)!==layer?'<br>目标在另一层，请切换显示':''}`;
+ $('ground-note').textContent='黑表笔参考地：'+rail.ground+'；输出电容地端候选：'+rail.ground_points.join('、')+'。先确认实物地导通。';
+}
+async function analyze(){
+ try{readForm();if(location.protocol==='file:'){throw Error('离线页不能执行 Python 诊断，请按上方说明打开本机服务。');}
+ const seq=++requestNo,snapshot=JSON.stringify(session);$('analyze').disabled=true;
+ const response=await fetch('/analyze',{method:'POST',headers:{'Content-Type':'application/json'},body:snapshot});const r=await response.json();if(seq!==requestNo)return;if(!response.ok)throw Error(r.error||'分析失败');latest=r;$('error').textContent='';
+ $('result').innerHTML=`<div class="result ${r.status.includes('停止')?'stop':''}"><div class="code">${esc(r.code)} · ${esc(SOURCE[r.source])}</div><h2>${esc(r.status)}</h2><p>${esc(r.summary)}</p><h3>下一步</h3><p>${esc(r.next.instruction)}</p><h3>为什么这样查</h3><p>${esc(r.next.why)}</p>${r.next.expected?`<p><b>${esc(r.next.expected)}</b></p>`:''}${r.next.points.length?'<button id="next-locate">定位下一测点</button>':''}</div><h3>已有读数能说明什么</h3><p>${r.observations.map(esc).join('<br>')||'还没有本阶段有效读数。'}</p>`;
+ if($('next-locate'))$('next-locate').onclick=()=>{selected=r.next.points[0];$('probe').value=r.next.role;draw();};
+ }catch(e){$('error').textContent=e.message;}finally{$('analyze').disabled=false;}
+}
+$('board').onchange=()=>{board=DATA.boards.find(b=>b.id===$('board').value);rail=board.rails[0];if(rail)fresh();else{$('error').textContent='此板没有识别出支持的电源，请检查识别范围。';}};
+$('rail').onchange=()=>{rail=board.rails.find(r=>r.id===$('rail').value);fresh();};$('fresh').onclick=fresh;
+for(const id of ['version','load-state','power-state','hazard','function','ground','action','stage-label'])$(id).oninput=()=>{invalidate();readForm();};
+$('analyze').onclick=analyze;$('layer').onchange=draw;$('probe').onchange=()=>{selected=rail.roles[$('probe').value].points[0];draw();};
+function append(copy){readForm();const id='stage-'+Date.now(),s=copy?clone(stage()):blank(id,'修复后复测');s.id=id;if(copy){s.source='simulation';s.label+=' · 模拟副本';}session.stages.push(s);session.active_stage=id;invalidate();render();}
+$('stage-new').onclick=()=>append(false);$('copy').onclick=()=>append(true);
+$('export').onclick=()=>{readForm();const a=document.createElement('a'),url=URL.createObjectURL(new Blob([JSON.stringify(session,null,2)+'\n'],{type:'application/json'}));a.href=url;a.download=`pcbguard-${session.board_id}-${session.rail_id}.json`;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
+$('import').onclick=()=>$('file').click();$('file').onchange=async()=>{try{const f=$('file').files[0];if(!f||f.size>200000)throw Error('请选择不超过 200 KB 的 JSON');const s=JSON.parse(await f.text());const b=DATA.boards.find(x=>x.id===s.board_id);if(!b)throw Error('该板卡未载入工作台');const r=b.rails.find(x=>x.id===s.rail_id);if(!r)throw Error('该电源未识别');if(location.protocol==='file:')throw Error('请在本机服务中导入，以先校验测量格式');const res=await fetch('/analyze',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(s)});const checked=await res.json();if(!res.ok)throw Error(checked.error);board=b;rail=r;session=s;invalidate();render();analyze();}catch(e){$('error').textContent=e.message;}finally{$('file').value='';}};
+$('scenario').innerHTML+=DATA.sessions.map((s,i)=>option(i,s.title)).join('');$('load').onclick=()=>{const id=$('scenario').value;if(id==='')return;session=clone(DATA.sessions[Number(id)].session);board=DATA.boards.find(x=>x.id===session.board_id);rail=board.rails.find(x=>x.id===session.rail_id);invalidate();render();analyze();};
+if(location.protocol==='file:')$('offline').classList.remove('hidden');fresh();
+</script></html>

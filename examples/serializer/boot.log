@@ -1,0 +1,4 @@
+[    4.936339] imx678 7-003b: GMSL2 link B ready: DES=0xbe SER@0x41=0xbf sensor alias=0x3b
+[    4.937056] imx678 7-003b: Detected imx678 id 000001
+[    5.454271] imx678 7-001a: GMSL2 link A ready: DES=0xbe SER@0x40=0xbf sensor alias=0x1a
+[    5.454999] imx678 7-001a: Detected imx678 id 000001

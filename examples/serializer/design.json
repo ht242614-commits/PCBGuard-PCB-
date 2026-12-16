@@ -1,0 +1,17 @@
+{
+  "rails": [
+    {"ic":"U1","fb_pin":"4","upper":"R11","lower":"R12","reference_v":0.596,"point":"C3","output_pin":"2"},
+    {"ic":"U2","fb_pin":"4","upper":"R14","lower":"R16","reference_v":0.6,"point":"C11","output_pin":"2"},
+    {"ic":"U3","fb_pin":"4","upper":"R15","lower":"R18","reference_v":0.6,"point":"C13","output_pin":"2"}
+  ],
+  "downstream_max_v": 6,
+  "links": [
+    {"name":"B 路 5 V","members":["C27.2","C34.2","U7.5","U7.7","U7.8"],"net":"VCC_5V_2"},
+    {"name":"B 路 PG → EN","members":["U7.6","R39.1","U8.5"]},
+    {"name":"A 路 CAP_VDD","members":["U4.14","C18.1","C21.1"]},
+    {"name":"B 路 CAP_VDD","members":["U9.14","C42.1","C45.1"]}
+  ],
+  "serializer_id": "0xBF",
+  "ports": {"RF1":"U4", "RF2":"U9"},
+  "required_samples": 5
+}

@@ -1,0 +1,11 @@
+{"type": "DOCHEAD", "ticket": 1}||{"docType": "PCB", "uuid": "demo-vias"}|
+{"type": "NET", "ticket": 121, "id": "[\"NET\",\"\"]"}||{}|
+{"type": "NET", "ticket": 122, "id": "[\"NET\",\"GND\"]"}||{}|
+{"type": "NET", "ticket": 123, "id": "[\"NET\",\"VA\"]"}||{}|
+{"type": "NET", "ticket": 124, "id": "[\"NET\",\"OUT\"]"}||{}|
+{"type": "VIA", "ticket": 148, "id": "via0"}||{"netName": "OUT", "centerX": -55.118110236220474, "centerY": 51.181102362204726}|
+{"type": "VIA", "ticket": 149, "id": "via1"}||{"netName": "OUT", "centerX": -55.118110236220474, "centerY": -51.181102362204726}|
+{"type": "VIA", "ticket": 150, "id": "via2"}||{"netName": "GND", "centerX": 15.748031496062994, "centerY": -1.9685039370078743}|
+{"type": "VIA", "ticket": 151, "id": "via3"}||{"netName": "GND", "centerX": 0.0, "centerY": -110.23622047244095}|
+{"type":"COMPONENT","id":"resistor","ticket":152}||{"attrs":{"DeviceName":"{\"name\":\"0402WGF9101TCE\"}"}}|
+{"type":"ATTR","id":"label","ticket":153}||{"key":"Designator","value":"R1","parentId":"resistor"}|

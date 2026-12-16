@@ -1,0 +1,20 @@
+{
+  "context": "三条均为构造的教学数据，演示相同电压在不同状态下的判定及复测。",
+  "readings": [
+    {
+      "device": "DRV8428", "stage": "待机", "source": "模拟",
+      "point": "DVDD", "state": "休眠", "nsleep_v": 0,
+      "vm_v": 12, "load": "无外部负载", "voltage_v": 0
+    },
+    {
+      "device": "DRV8428", "stage": "唤醒初测", "source": "模拟",
+      "point": "DVDD", "state": "稳定唤醒", "nsleep_v": 3.3,
+      "vm_v": 12, "load": "无外部负载", "voltage_v": 0
+    },
+    {
+      "device": "DRV8428", "stage": "同工况复测", "source": "模拟",
+      "point": "DVDD", "state": "稳定唤醒", "nsleep_v": 3.3,
+      "vm_v": 12, "load": "无外部负载", "voltage_v": 5.01
+    }
+  ]
+}

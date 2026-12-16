@@ -1,0 +1,15 @@
+{
+  "kind": "voltage",
+  "basis": "TI DRV8428 数据手册 §6.5、§7.3、§7.4。仅在芯片已稳定唤醒、6 V < VM < 33 V 且 DVDD 无外部负载时核对 4.75–5.25 V。https://www.ti.com/lit/ds/symlink/drv8428.pdf",
+  "point": "DVDD",
+  "when": {
+    "device": "DRV8428",
+    "state": "稳定唤醒",
+    "vm_v": {"gt": 6, "lt": 33},
+    "nsleep_v": {"min": 1.5, "max": 5.5},
+    "load": "无外部负载"
+  },
+  "min_v": 4.75,
+  "max_v": 5.25,
+  "next_check": "复核测量参考地、芯片端 VM 和 nSLEEP，再核对 DVDD 电容、焊接与地连接。先定位异常范围。"
+}

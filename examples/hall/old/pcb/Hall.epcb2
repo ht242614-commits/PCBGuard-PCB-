@@ -1,0 +1,3 @@
+{"type":"DOCHEAD","ticket":1}||{"docType":"PCB","uuid":"demo-old"}|
+{"type":"COMPONENT","id":"resistor","ticket":1049}||{"attrs":{"DeviceName":"{\"name\":\"0402WGF1002TCE\"}"}}|
+{"type":"ATTR","id":"label","ticket":1053}||{"key":"Designator","value":"R1","parentId":"resistor"}

@@ -1,0 +1,24 @@
+{
+  "version": "2.0.0",
+  "components": {
+    "example-j1": {
+      "props": {
+        "Designator": "J1"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "OUT"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        },
+        "3": {
+          "number": "3",
+          "net": "VA"
+        }
+      }
+    }
+  }
+}

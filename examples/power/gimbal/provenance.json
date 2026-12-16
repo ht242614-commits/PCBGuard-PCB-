@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/gridinwork/STM32-3-Axis-Gimbal-Controller-DRV8311-SimpleFOC",
+  "commit": "652d2176d266cb36df2811fddf26d52babd740b5",
+  "license": "CERN-OHL-P-2.0",
+  "author": "gridinwork",
+  "changes": "仅保留网表位号、型号、数值、针脚网络，PCB 仅保留器件位置与焊盘网络；省略走线和库。",
+  "hardware_status": "作者说明未制板，布线未完成；本案例未进行实物测量。",
+  "files": {
+    "STM32-3-Axis-Gimbal-Controller-DRV8311-SimpleFOC-main/hardware/EasyEDA/Quad_08_GIMBAL.epro2": {
+      "sha256": "eae6be7ef671ae84b485bcabbe2452afa3434e59f2276f4bd18af1192ab4a4b8"
+    },
+    "STM32-3-Axis-Gimbal-Controller-DRV8311-SimpleFOC-main/hardware/EasyEDA/Quad_08_GIMBAL_Netlist.json": {
+      "sha256": "7e816152b86afec7dfc3e9bdfecd32755add3d30af8e2da1222045b37b27beb9"
+    }
+  }
+}

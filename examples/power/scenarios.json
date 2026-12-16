@@ -1,0 +1,382 @@
+[
+  {
+    "title": "串化板 · 历史6.86 V过压",
+    "session": {
+      "schema": 1,
+      "board_id": "serializer",
+      "rail_id": "U1",
+      "stages": [
+        {
+          "id": "history",
+          "label": "早期口述电压与FB",
+          "source": "historical",
+          "context": {
+            "board_version": "早期返修板（非12-12交付实物）",
+            "load": "未接摄像头",
+            "ground_verified": true,
+            "power_state": "steady",
+            "hazard": "unknown",
+            "functional": "unknown"
+          },
+          "readings": {
+            "output": {
+              "point": "C3.2",
+              "voltage_v": 6.86
+            },
+            "fb": {
+              "point": "U1.4",
+              "voltage_v": 0.83
+            }
+          },
+          "action": "来源：examples/serializer/history.json。未补造芯片端VIN、EN；后续已口述恢复但缺逐点新读数。"
+        }
+      ],
+      "active_stage": "history"
+    }
+  },
+  {
+    "title": "串化板 · 动态排查七个阶段（模拟）",
+    "session": {
+      "schema": 1,
+      "board_id": "serializer",
+      "rail_id": "U2",
+      "stages": [
+        {
+          "id": "s1",
+          "label": "只有输出偏低",
+          "source": "simulation",
+          "context": {
+            "board_version": "模拟验证工况（非实物）",
+            "load": "模拟固定负载",
+            "ground_verified": true,
+            "power_state": "steady",
+            "hazard": "clear",
+            "functional": "unknown"
+          },
+          "readings": {
+            "output": {
+              "point": "C11.2",
+              "voltage_v": 0.9
+            }
+          },
+          "action": "独立模拟阶段，用于展示读数变化带来的不同分支；不是用户实际操作记录。"
+        },
+        {
+          "id": "s2",
+          "label": "补测AVIN",
+          "source": "simulation",
+          "context": {
+            "board_version": "模拟验证工况（非实物）",
+            "load": "模拟固定负载",
+            "ground_verified": true,
+            "power_state": "steady",
+            "hazard": "clear",
+            "functional": "unknown"
+          },
+          "readings": {
+            "output": {
+              "point": "C11.2",
+              "voltage_v": 0.9
+            },
+            "vin7": {
+              "point": "U2.7",
+              "voltage_v": 5
+            }
+          },
+          "action": "独立模拟阶段，用于展示读数变化带来的不同分支；不是用户实际操作记录。"
+        },
+        {
+          "id": "s3",
+          "label": "再补测PVIN",
+          "source": "simulation",
+          "context": {
+            "board_version": "模拟验证工况（非实物）",
+            "load": "模拟固定负载",
+            "ground_verified": true,
+            "power_state": "steady",
+            "hazard": "clear",
+            "functional": "unknown"
+          },
+          "readings": {
+            "output": {
+              "point": "C11.2",
+              "voltage_v": 0.9
+            },
+            "vin7": {
+              "point": "U2.7",
+              "voltage_v": 5
+            },
+            "vin8": {
+              "point": "U2.8",
+              "voltage_v": 5
+            }
+          },
+          "action": "独立模拟阶段，用于展示读数变化带来的不同分支；不是用户实际操作记录。"
+        },
+        {
+          "id": "s4",
+          "label": "EN低，先查启动",
+          "source": "simulation",
+          "context": {
+            "board_version": "模拟验证工况（非实物）",
+            "load": "模拟固定负载",
+            "ground_verified": true,
+            "power_state": "steady",
+            "hazard": "clear",
+            "functional": "unknown"
+          },
+          "readings": {
+            "output": {
+              "point": "C11.2",
+              "voltage_v": 0.9
+            },
+            "vin7": {
+              "point": "U2.7",
+              "voltage_v": 5
+            },
+            "vin8": {
+              "point": "U2.8",
+              "voltage_v": 5
+            },
+            "en": {
+              "point": "U2.5",
+              "voltage_v": 0
+            }
+          },
+          "action": "独立模拟阶段，用于展示读数变化带来的不同分支；不是用户实际操作记录。"
+        },
+        {
+          "id": "s5",
+          "label": "EN恢复后仍低，补FB",
+          "source": "simulation",
+          "context": {
+            "board_version": "模拟验证工况（非实物）",
+            "load": "模拟固定负载",
+            "ground_verified": true,
+            "power_state": "steady",
+            "hazard": "clear",
+            "functional": "unknown"
+          },
+          "readings": {
+            "output": {
+              "point": "C11.2",
+              "voltage_v": 0.9
+            },
+            "vin7": {
+              "point": "U2.7",
+              "voltage_v": 5
+            },
+            "vin8": {
+              "point": "U2.8",
+              "voltage_v": 5
+            },
+            "en": {
+              "point": "U2.5",
+              "voltage_v": 5
+            }
+          },
+          "action": "独立模拟阶段，用于展示读数变化带来的不同分支；不是用户实际操作记录。"
+        },
+        {
+          "id": "s6",
+          "label": "FB随输出偏低",
+          "source": "simulation",
+          "context": {
+            "board_version": "模拟验证工况（非实物）",
+            "load": "模拟固定负载",
+            "ground_verified": true,
+            "power_state": "steady",
+            "hazard": "clear",
+            "functional": "unknown"
+          },
+          "readings": {
+            "output": {
+              "point": "C11.2",
+              "voltage_v": 0.9
+            },
+            "vin7": {
+              "point": "U2.7",
+              "voltage_v": 5
+            },
+            "vin8": {
+              "point": "U2.8",
+              "voltage_v": 5
+            },
+            "en": {
+              "point": "U2.5",
+              "voltage_v": 5
+            },
+            "fb": {
+              "point": "U2.4",
+              "voltage_v": 0.54
+            }
+          },
+          "action": "独立模拟阶段，用于展示读数变化带来的不同分支；不是用户实际操作记录。"
+        },
+        {
+          "id": "s7",
+          "label": "模拟修复后同工况复验",
+          "source": "simulation",
+          "context": {
+            "board_version": "模拟验证工况（非实物）",
+            "load": "模拟固定负载",
+            "ground_verified": true,
+            "power_state": "steady",
+            "hazard": "clear",
+            "functional": "pass"
+          },
+          "readings": {
+            "output": {
+              "point": "C11.2",
+              "voltage_v": 1.0
+            },
+            "vin7": {
+              "point": "U2.7",
+              "voltage_v": 5
+            },
+            "vin8": {
+              "point": "U2.8",
+              "voltage_v": 5
+            },
+            "en": {
+              "point": "U2.5",
+              "voltage_v": 5
+            }
+          },
+          "action": "假设纠正实装电容并独立复测，功能结果也是模拟。"
+        }
+      ],
+      "active_stage": "s1"
+    }
+  },
+  {
+    "title": "云台板 · 换板迁移与反馈异常（模拟）",
+    "session": {
+      "schema": 1,
+      "board_id": "gimbal",
+      "rail_id": "U5",
+      "stages": [
+        {
+          "id": "g1",
+          "label": "输入/EN正常，输出偏低",
+          "source": "simulation",
+          "context": {
+            "board_version": "模拟验证工况（非实物）",
+            "load": "模拟固定负载",
+            "ground_verified": true,
+            "power_state": "steady",
+            "hazard": "clear",
+            "functional": "unknown"
+          },
+          "readings": {
+            "output": {
+              "point": "C33.1",
+              "voltage_v": 3.2
+            },
+            "vin3": {
+              "point": "U5.3",
+              "voltage_v": 12
+            },
+            "en": {
+              "point": "U5.5",
+              "voltage_v": 2
+            }
+          },
+          "action": ""
+        },
+        {
+          "id": "g2",
+          "label": "补FB后指向反馈路径",
+          "source": "simulation",
+          "context": {
+            "board_version": "模拟验证工况（非实物）",
+            "load": "模拟固定负载",
+            "ground_verified": true,
+            "power_state": "steady",
+            "hazard": "clear",
+            "functional": "unknown"
+          },
+          "readings": {
+            "output": {
+              "point": "C33.1",
+              "voltage_v": 3.2
+            },
+            "vin3": {
+              "point": "U5.3",
+              "voltage_v": 12
+            },
+            "en": {
+              "point": "U5.5",
+              "voltage_v": 2
+            },
+            "fb": {
+              "point": "U5.4",
+              "voltage_v": 0.59
+            }
+          },
+          "action": ""
+        },
+        {
+          "id": "g3",
+          "label": "修复后电压达标，功能未测",
+          "source": "simulation",
+          "context": {
+            "board_version": "模拟验证工况（非实物）",
+            "load": "模拟固定负载",
+            "ground_verified": true,
+            "power_state": "steady",
+            "hazard": "clear",
+            "functional": "unknown"
+          },
+          "readings": {
+            "output": {
+              "point": "C33.1",
+              "voltage_v": 5.06
+            },
+            "vin3": {
+              "point": "U5.3",
+              "voltage_v": 12
+            },
+            "en": {
+              "point": "U5.5",
+              "voltage_v": 2
+            }
+          },
+          "action": "假设修复分压支路；这是模拟，不表示原作者板卡存在该故障。"
+        }
+      ],
+      "active_stage": "g1"
+    }
+  },
+  {
+    "title": "当前有焦味，功能通过也停止上电（模拟）",
+    "session": {
+      "schema": 1,
+      "board_id": "serializer",
+      "rail_id": "U2",
+      "stages": [
+        {
+          "id": "hot",
+          "label": "焦味仍存在",
+          "source": "simulation",
+          "context": {
+            "board_version": "模拟验证工况（非实物）",
+            "load": "模拟固定负载",
+            "ground_verified": true,
+            "power_state": "steady",
+            "hazard": "active",
+            "functional": "unknown"
+          },
+          "readings": {
+            "output": {
+              "point": "C11.2",
+              "voltage_v": 1.0
+            }
+          },
+          "action": ""
+        }
+      ],
+      "active_stage": "hot"
+    }
+  }
+]

@@ -1,0 +1,4 @@
+interface:
+  display_name: "PCBGuard 审板与实测诊断"
+  short_description: "核对嘉立创工程中的接口和过孔约束，按实物状态分析测量与复测结果"
+  default_prompt: "使用 $pcbguard 审查我的嘉立创工程，并根据实测数据给出下一步测量建议。"

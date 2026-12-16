@@ -1,0 +1,1577 @@
+{
+  "version": "2.0.0",
+  "components": {
+    "U2": {
+      "props": {
+        "Designator": "U2",
+        "DeviceName": "TPS62067DSGT",
+        "Value": "={Manufacturer Part}"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "$2N5"
+        },
+        "3": {
+          "number": "3",
+          "net": "GND"
+        },
+        "4": {
+          "number": "4",
+          "net": "$2N7"
+        },
+        "5": {
+          "number": "5",
+          "net": "VCC_5V"
+        },
+        "6": {
+          "number": "6",
+          "net": "$2N18"
+        },
+        "7": {
+          "number": "7",
+          "net": "VCC_5V"
+        },
+        "8": {
+          "number": "8",
+          "net": "VCC_5V"
+        },
+        "9": {
+          "number": "9",
+          "net": "GND"
+        }
+      }
+    },
+    "C10": {
+      "props": {
+        "Designator": "C10",
+        "DeviceName": "HGC0402R5106M100NTEJ",
+        "Value": "10uF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "VCC_5V"
+        }
+      }
+    },
+    "L2": {
+      "props": {
+        "Designator": "L2",
+        "DeviceName": "DFE201612PD-2R2M=P2",
+        "Value": "2.2uH"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "$2N5"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V0"
+        }
+      }
+    },
+    "C8": {
+      "props": {
+        "Designator": "C8",
+        "DeviceName": "CC0402JRNPO9BN101",
+        "Value": "100pF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "$2N7"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V0"
+        }
+      }
+    },
+    "R14": {
+      "props": {
+        "Designator": "R14",
+        "DeviceName": "FRC0402F1003TS",
+        "Value": "100kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "$2N7"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V0"
+        }
+      }
+    },
+    "R16": {
+      "props": {
+        "Designator": "R16",
+        "DeviceName": "FRC0402F1503TS",
+        "Value": "150kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "$2N7"
+        }
+      }
+    },
+    "C11": {
+      "props": {
+        "Designator": "C11",
+        "DeviceName": "HGC0402R5106M100NTEJ",
+        "Value": "10uF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V0"
+        }
+      }
+    },
+    "C13": {
+      "props": {
+        "Designator": "C13",
+        "DeviceName": "HGC0402R5106M100NTEJ",
+        "Value": "10uF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V8"
+        }
+      }
+    },
+    "R18": {
+      "props": {
+        "Designator": "R18",
+        "DeviceName": "FRC0402F1003TS",
+        "Value": "100kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "$2N12"
+        }
+      }
+    },
+    "R15": {
+      "props": {
+        "Designator": "R15",
+        "DeviceName": "FRC0402F2003TS",
+        "Value": "200kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "$2N12"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V8"
+        }
+      }
+    },
+    "C9": {
+      "props": {
+        "Designator": "C9",
+        "DeviceName": "CC0402JRNPO9BN101",
+        "Value": "100pF/50V"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "$2N12"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V8"
+        }
+      }
+    },
+    "L3": {
+      "props": {
+        "Designator": "L3",
+        "DeviceName": "DFE201612PD-2R2M=P2",
+        "Value": "2.2uH"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "$2N14"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V8"
+        }
+      }
+    },
+    "C12": {
+      "props": {
+        "Designator": "C12",
+        "DeviceName": "HGC0402R5106M100NTEJ",
+        "Value": "10uF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "VCC_5V"
+        }
+      }
+    },
+    "U3": {
+      "props": {
+        "Designator": "U3",
+        "DeviceName": "TPS62067DSGT",
+        "Value": "={Manufacturer Part}"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "$2N14"
+        },
+        "3": {
+          "number": "3",
+          "net": "GND"
+        },
+        "4": {
+          "number": "4",
+          "net": "$2N12"
+        },
+        "5": {
+          "number": "5",
+          "net": "$2N18"
+        },
+        "6": {
+          "number": "6",
+          "net": ""
+        },
+        "7": {
+          "number": "7",
+          "net": "VCC_5V"
+        },
+        "8": {
+          "number": "8",
+          "net": "VCC_5V"
+        },
+        "9": {
+          "number": "9",
+          "net": "GND"
+        }
+      }
+    },
+    "R17": {
+      "props": {
+        "Designator": "R17",
+        "DeviceName": "FRC0402F1002TS",
+        "Value": "10kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "$2N18"
+        },
+        "2": {
+          "number": "2",
+          "net": "VCC_5V"
+        }
+      }
+    },
+    "C4": {
+      "props": {
+        "Designator": "C4",
+        "DeviceName": "GRM155R71H104KE14D",
+        "Value": "100nF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VCC_12V"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "R10": {
+      "props": {
+        "Designator": "R10",
+        "DeviceName": "RC0402FR-074K7L",
+        "Value": "4.7kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "$2N30"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "R13": {
+      "props": {
+        "Designator": "R13",
+        "DeviceName": "FRC0402F1002TS",
+        "Value": "10kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VCC_12V"
+        },
+        "2": {
+          "number": "2",
+          "net": "$2N30"
+        }
+      }
+    },
+    "C3": {
+      "props": {
+        "Designator": "C3",
+        "DeviceName": "HGC0402R5106M100NTEJ",
+        "Value": "10uF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "VCC_5V"
+        }
+      }
+    },
+    "R12": {
+      "props": {
+        "Designator": "R12",
+        "DeviceName": "FRC0402F1332TS",
+        "Value": "13.3kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "$2N35"
+        }
+      }
+    },
+    "C2": {
+      "props": {
+        "Designator": "C2",
+        "DeviceName": "CC0402JRNPO9BN101",
+        "Value": "100pF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VCC_5V"
+        },
+        "2": {
+          "number": "2",
+          "net": "$2N35"
+        }
+      }
+    },
+    "R11": {
+      "props": {
+        "Designator": "R11",
+        "DeviceName": "FRC0402F1003TS",
+        "Value": "100kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VCC_5V"
+        },
+        "2": {
+          "number": "2",
+          "net": "$2N35"
+        }
+      }
+    },
+    "C1": {
+      "props": {
+        "Designator": "C1",
+        "DeviceName": "GRM155R71H104KE14D",
+        "Value": "100nF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "$2N37"
+        },
+        "2": {
+          "number": "2",
+          "net": "$2N36"
+        }
+      }
+    },
+    "R9": {
+      "props": {
+        "Designator": "R9",
+        "DeviceName": "FRC0402F10R0TS",
+        "Value": "10Ω"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "$2N38"
+        },
+        "2": {
+          "number": "2",
+          "net": "$2N37"
+        }
+      }
+    },
+    "U1": {
+      "props": {
+        "Designator": "U1",
+        "DeviceName": "TPS54202DDCR",
+        "Value": "={Manufacturer Part}"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "$2N36"
+        },
+        "3": {
+          "number": "3",
+          "net": "VCC_12V"
+        },
+        "4": {
+          "number": "4",
+          "net": "$2N35"
+        },
+        "5": {
+          "number": "5",
+          "net": "$2N30"
+        },
+        "6": {
+          "number": "6",
+          "net": "$2N38"
+        }
+      }
+    },
+    "L4": {
+      "props": {
+        "Designator": "L4",
+        "DeviceName": "SRP4020TA-220M",
+        "Value": "22uH"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "$2N23"
+        },
+        "2": {
+          "number": "2",
+          "net": "VCC_12V"
+        }
+      }
+    },
+    "L1": {
+      "props": {
+        "Designator": "L1",
+        "DeviceName": "MWSA0402S-100MT",
+        "Value": "={Manufacturer Part}"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VCC_5V"
+        },
+        "2": {
+          "number": "2",
+          "net": "$2N36"
+        }
+      }
+    },
+    "C5": {
+      "props": {
+        "Designator": "C5",
+        "DeviceName": "22uF/25V",
+        "Value": "22uF/25V"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VCC_12V"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C6": {
+      "props": {
+        "Designator": "C6",
+        "DeviceName": "22uF/25V",
+        "Value": "22uF/25V"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VCC_12V"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C7": {
+      "props": {
+        "Designator": "C7",
+        "DeviceName": "22uF/25V",
+        "Value": "22uF/25V"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VCC_12V"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "R24": {
+      "props": {
+        "Designator": "R24",
+        "DeviceName": "FRC0402F3242TS",
+        "Value": "32.4kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "GMSL_CFG0"
+        }
+      }
+    },
+    "R22": {
+      "props": {
+        "Designator": "R22",
+        "DeviceName": "FRC0402F6812TS",
+        "Value": "68.1kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GMSL_CFG0"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V8"
+        }
+      }
+    },
+    "R23": {
+      "props": {
+        "Designator": "R23",
+        "DeviceName": "FRC0402F6812TS",
+        "Value": "68.1kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "GMSL_CFG1"
+        }
+      }
+    },
+    "R21": {
+      "props": {
+        "Designator": "R21",
+        "DeviceName": "FRC0402F3242TS",
+        "Value": "32.4kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GMSL_CFG1"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V8"
+        }
+      }
+    },
+    "LED1": {
+      "props": {
+        "Designator": "LED1",
+        "DeviceName": "19-217/BHC-ZL1M2RY/3T",
+        "Value": "={Manufacturer Part}"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VCC_5V"
+        },
+        "2": {
+          "number": "2",
+          "net": "$3N8"
+        }
+      }
+    },
+    "R19": {
+      "props": {
+        "Designator": "R19",
+        "DeviceName": "RC0402FR-074K7L",
+        "Value": "4.7kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "$3N9"
+        },
+        "2": {
+          "number": "2",
+          "net": "$3N8"
+        }
+      }
+    },
+    "C17": {
+      "props": {
+        "Designator": "C17",
+        "DeviceName": "CL05B103KB5NNNC",
+        "Value": "10nF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V8"
+        }
+      }
+    },
+    "C16": {
+      "props": {
+        "Designator": "C16",
+        "DeviceName": "CL05B103KB5NNNC",
+        "Value": "10nF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V0"
+        }
+      }
+    },
+    "C23": {
+      "props": {
+        "Designator": "C23",
+        "DeviceName": "GRM155R71H104KE14D",
+        "Value": "100nF"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "GMSL_RESET_N"
+        }
+      }
+    },
+    "R26": {
+      "props": {
+        "Designator": "R26",
+        "DeviceName": "FRC0402F1002TS",
+        "Value": "10kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GMSL_RESET_N"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V8"
+        }
+      }
+    },
+    "R29": {
+      "props": {
+        "Designator": "R29",
+        "DeviceName": "RC0402FR-074K7L",
+        "Value": "4.7kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GMSL_SDA"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V8"
+        }
+      }
+    },
+    "R30": {
+      "props": {
+        "Designator": "R30",
+        "DeviceName": "RC0402FR-074K7L",
+        "Value": "4.7kΩ"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GMSL_SCL"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V8"
+        }
+      }
+    },
+    "U7": {
+      "props": {
+        "Designator": "U7",
+        "DeviceName": "TPS62067DSGT",
+        "Value": "={Manufacturer Part}"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "$4N5"
+        },
+        "3": {
+          "number": "3",
+          "net": "GND"
+        },
+        "4": {
+          "number": "4",
+          "net": "$4N7"
+        },
+        "5": {
+          "number": "5",
+          "net": "VCC_5V_2"
+        },
+        "6": {
+          "number": "6",
+          "net": "$4N18"
+        },
+        "7": {
+          "number": "7",
+          "net": "VCC_5V_2"
+        },
+        "8": {
+          "number": "8",
+          "net": "VCC_5V_2"
+        },
+        "9": {
+          "number": "9",
+          "net": "GND"
+        }
+      }
+    },
+    "U8": {
+      "props": {
+        "Designator": "U8",
+        "DeviceName": "TPS62067DSGT",
+        "Value": "={Manufacturer Part}"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "$4N14"
+        },
+        "3": {
+          "number": "3",
+          "net": "GND"
+        },
+        "4": {
+          "number": "4",
+          "net": "$4N12"
+        },
+        "5": {
+          "number": "5",
+          "net": "$4N18"
+        },
+        "6": {
+          "number": "6",
+          "net": ""
+        },
+        "7": {
+          "number": "7",
+          "net": "VCC_5V_2"
+        },
+        "8": {
+          "number": "8",
+          "net": "VCC_5V_2"
+        },
+        "9": {
+          "number": "9",
+          "net": "GND"
+        }
+      }
+    },
+    "C34": {
+      "props": {
+        "Designator": "C34",
+        "DeviceName": "10uF/10V",
+        "Value": "10uF/10V"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "VCC_5V_2"
+        }
+      }
+    },
+    "C35": {
+      "props": {
+        "Designator": "C35",
+        "DeviceName": "10uF/10V",
+        "Value": "10uF/10V"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V0_2"
+        }
+      }
+    },
+    "C37": {
+      "props": {
+        "Designator": "C37",
+        "DeviceName": "10uF/10V",
+        "Value": "10uF/10V"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V8_2"
+        }
+      }
+    },
+    "C36": {
+      "props": {
+        "Designator": "C36",
+        "DeviceName": "10uF/10V",
+        "Value": "10uF/10V"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "VCC_5V_2"
+        }
+      }
+    },
+    "C27": {
+      "props": {
+        "Designator": "C27",
+        "DeviceName": "10uF/10V",
+        "Value": "10uF/10V"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "VCC_5V_2"
+        }
+      }
+    },
+    "L6": {
+      "props": {
+        "Designator": "L6",
+        "DeviceName": "DFE201612PD-2R2M=P2",
+        "Value": "2.2uH"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "$4N5"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V0_2"
+        }
+      }
+    },
+    "L7": {
+      "props": {
+        "Designator": "L7",
+        "DeviceName": "DFE201612PD-2R2M=P2",
+        "Value": "2.2uH"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "$4N14"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V8_2"
+        }
+      }
+    },
+    "C32": {
+      "props": {
+        "Designator": "C32",
+        "DeviceName": "100pF/50V",
+        "Value": "100pF/50V"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "$4N7"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V0_2"
+        }
+      }
+    },
+    "C33": {
+      "props": {
+        "Designator": "C33",
+        "DeviceName": "100pF/50V",
+        "Value": "100pF/50V"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "$4N12"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V8_2"
+        }
+      }
+    },
+    "C26": {
+      "props": {
+        "Designator": "C26",
+        "DeviceName": "100pF/50V",
+        "Value": "100pF/50V"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VCC_5V_2"
+        },
+        "2": {
+          "number": "2",
+          "net": "$4N35"
+        }
+      }
+    },
+    "R36": {
+      "props": {
+        "Designator": "R36",
+        "DeviceName": "200k",
+        "Value": "100k"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "$4N7"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V0_2"
+        }
+      }
+    },
+    "R37": {
+      "props": {
+        "Designator": "R37",
+        "DeviceName": "200k",
+        "Value": "200k"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "$4N12"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V8_2"
+        }
+      }
+    },
+    "R38": {
+      "props": {
+        "Designator": "R38",
+        "DeviceName": "150k",
+        "Value": "150k"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "$4N7"
+        }
+      }
+    },
+    "R40": {
+      "props": {
+        "Designator": "R40",
+        "DeviceName": "100k",
+        "Value": "100k"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "$4N12"
+        }
+      }
+    },
+    "R33": {
+      "props": {
+        "Designator": "R33",
+        "DeviceName": "100k",
+        "Value": "100k"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VCC_5V_2"
+        },
+        "2": {
+          "number": "2",
+          "net": "$4N35"
+        }
+      }
+    },
+    "R39": {
+      "props": {
+        "Designator": "R39",
+        "DeviceName": "10k",
+        "Value": "10k"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "$4N18"
+        },
+        "2": {
+          "number": "2",
+          "net": "VCC_5V_2"
+        }
+      }
+    },
+    "R35": {
+      "props": {
+        "Designator": "R35",
+        "DeviceName": "10k",
+        "Value": "10k"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VCC_12V_2"
+        },
+        "2": {
+          "number": "2",
+          "net": "$4N30"
+        }
+      }
+    },
+    "C28": {
+      "props": {
+        "Designator": "C28",
+        "DeviceName": "100nF/50V",
+        "Value": "100nF/50V"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VCC_12V_2"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C25": {
+      "props": {
+        "Designator": "C25",
+        "DeviceName": "100nF/50V",
+        "Value": "100nF/50V"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "$4N37"
+        },
+        "2": {
+          "number": "2",
+          "net": "$4N36"
+        }
+      }
+    },
+    "C31": {
+      "props": {
+        "Designator": "C31",
+        "DeviceName": "22uF/25V",
+        "Value": "22uF/25V"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VCC_12V_2"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C30": {
+      "props": {
+        "Designator": "C30",
+        "DeviceName": "22uF/25V",
+        "Value": "22uF/25V"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VCC_12V_2"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "C29": {
+      "props": {
+        "Designator": "C29",
+        "DeviceName": "22uF/25V",
+        "Value": "22uF/25V"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VCC_12V_2"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "R32": {
+      "props": {
+        "Designator": "R32",
+        "DeviceName": "4.7k",
+        "Value": "4.7k"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "$4N30"
+        },
+        "2": {
+          "number": "2",
+          "net": "GND"
+        }
+      }
+    },
+    "R34": {
+      "props": {
+        "Designator": "R34",
+        "DeviceName": "13.3k",
+        "Value": "13.3k"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "$4N35"
+        }
+      }
+    },
+    "R31": {
+      "props": {
+        "Designator": "R31",
+        "DeviceName": "10R",
+        "Value": "10R"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "$4N38"
+        },
+        "2": {
+          "number": "2",
+          "net": "$4N37"
+        }
+      }
+    },
+    "U6": {
+      "props": {
+        "Designator": "U6",
+        "DeviceName": "TPS54202DDCR",
+        "Value": "={Manufacturer Part}"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "$4N36"
+        },
+        "3": {
+          "number": "3",
+          "net": "VCC_12V_2"
+        },
+        "4": {
+          "number": "4",
+          "net": "$4N35"
+        },
+        "5": {
+          "number": "5",
+          "net": "$4N30"
+        },
+        "6": {
+          "number": "6",
+          "net": "$4N38"
+        }
+      }
+    },
+    "L8": {
+      "props": {
+        "Designator": "L8",
+        "DeviceName": "SRP4020TA-220M",
+        "Value": "22uH"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "$4N23"
+        },
+        "2": {
+          "number": "2",
+          "net": "VCC_12V_2"
+        }
+      }
+    },
+    "L5": {
+      "props": {
+        "Designator": "L5",
+        "DeviceName": "MWSA0402S-100MT",
+        "Value": "={Manufacturer Part}"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VCC_5V_2"
+        },
+        "2": {
+          "number": "2",
+          "net": "$4N36"
+        }
+      }
+    },
+    "R46": {
+      "props": {
+        "Designator": "R46",
+        "DeviceName": "32.4K",
+        "Value": "32.4K"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "GMSL_CFG0_2"
+        }
+      }
+    },
+    "R43": {
+      "props": {
+        "Designator": "R43",
+        "DeviceName": "32.4K",
+        "Value": "32.4K"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GMSL_CFG1_2"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V8_2"
+        }
+      }
+    },
+    "R44": {
+      "props": {
+        "Designator": "R44",
+        "DeviceName": "68.1K",
+        "Value": "68.1K"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GMSL_CFG0_2"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V8_2"
+        }
+      }
+    },
+    "R45": {
+      "props": {
+        "Designator": "R45",
+        "DeviceName": "68.1K",
+        "Value": "68.1K"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "GMSL_CFG1_2"
+        }
+      }
+    },
+    "LED2": {
+      "props": {
+        "Designator": "LED2",
+        "DeviceName": "19-217/BHC-ZL1M2RY/3T",
+        "Value": "={Manufacturer Part}"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "VCC_5V_2"
+        },
+        "2": {
+          "number": "2",
+          "net": "$5N8"
+        }
+      }
+    },
+    "R41": {
+      "props": {
+        "Designator": "R41",
+        "DeviceName": "4.7k",
+        "Value": "4.7k"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "$5N9"
+        },
+        "2": {
+          "number": "2",
+          "net": "$5N8"
+        }
+      }
+    },
+    "R51": {
+      "props": {
+        "Designator": "R51",
+        "DeviceName": "4.7k",
+        "Value": "4.7k"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GMSL_SDA_2"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V8_2"
+        }
+      }
+    },
+    "R52": {
+      "props": {
+        "Designator": "R52",
+        "DeviceName": "4.7k",
+        "Value": "4.7k"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GMSL_SCL_2"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V8_2"
+        }
+      }
+    },
+    "R48": {
+      "props": {
+        "Designator": "R48",
+        "DeviceName": "10k",
+        "Value": "10k"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GMSL_RESET_N_2"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V8_2"
+        }
+      }
+    },
+    "C41": {
+      "props": {
+        "Designator": "C41",
+        "DeviceName": "10nF/50V",
+        "Value": "10nF/50V"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V8_2"
+        }
+      }
+    },
+    "C40": {
+      "props": {
+        "Designator": "C40",
+        "DeviceName": "10nF/50V",
+        "Value": "10nF/50V"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "VDD_1V0_2"
+        }
+      }
+    },
+    "C47": {
+      "props": {
+        "Designator": "C47",
+        "DeviceName": "100nF/50V",
+        "Value": "100nF/50V"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "net": "GMSL_RESET_N_2"
+        }
+      }
+    }
+  }
+}

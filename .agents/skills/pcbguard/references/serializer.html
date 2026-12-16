@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PCBGuard · 双路串化板排障记录</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#15283b;--muted:#54697c;--line:#d9e2e8;--green:#006858;--mono:Consolas,monospace}
+body{margin:0;color:var(--ink);background:#f1f5f7;font:15px/1.65 "Microsoft YaHei",sans-serif}
+header{background:#0d2234;color:white}
+header>div,main,footer{width:min(1480px,94%);margin:auto}
+header>div,.row,nav,.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header>div{min-height:63px;padding:10px 0}
+header strong{font:700 22px Arial;letter-spacing:-.6px}
+header strong span{color:#54e4bc}
+header small{color:#b7c8d5}
+header .source{margin-left:auto;font:14px var(--mono)}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(23px,2.25vw,34px);letter-spacing:-.5px}
+h2{font-size:21px;line-height:1.4}
+h3{font-size:16px;margin-top:20px}
+p{margin-top:9px}
+small,.note,footer{font-size:13px;color:var(--muted)}
+.row{justify-content:space-between;margin:24px 0 16px}
+.warn{background:#fff5e6;border-left:4px solid #d58116;padding:9px 15px;color:#834210;font-size:14px}
+nav{margin:20px 0 17px;border-bottom:1px solid #c7d4de;gap:clamp(10px,2.4vw,36px)}
+button,input,select{font:inherit;color:inherit}
+button{background:transparent;padding:0;border:none;cursor:pointer}
+button:hover{color:var(--green)}
+nav button{font-weight:600;color:var(--muted);padding:8px 2px 11px;border-bottom:3px solid transparent}
+nav button[aria-pressed=true]{border-color:var(--green);color:var(--green)}
+.grid{display:grid;grid-template-columns:1.15fr 1fr;gap:18px;align-items:start}
+article,aside{min-width:0;border:1px solid var(--line);background:white;border-radius:12px;overflow:hidden}
+aside{position:sticky;top:12px}
+.tools{padding:16px 19px;gap:10px}
+.tools strong{margin-right:auto}
+input,select{border:1px solid #bccbd6;background:white;border-radius:6px;padding:5px 8px;font-size:14px;min-width:0}
+select{max-width:100%}
+canvas{display:block;width:100%;aspect-ratio:2.18;background:#0d2234;cursor:crosshair}
+.caption{display:flex;gap:12px;justify-content:space-between;color:#b4cedd;background:#0d2234;font-size:12px;padding:0 15px 11px}
+#detail{padding:18px 20px}
+#detail b{font:700 21px var(--mono);margin-right:10px}
+#detail small{display:block;margin-top:7px;overflow-wrap:anywhere}
+#partName{overflow-wrap:anywhere}
+.quick,.nets{display:flex;flex-wrap:wrap;gap:7px;margin-top:13px}
+.quick button,.nets button{padding:4px 10px;border:1px solid var(--line);border-radius:5px;font:14px/1.5 var(--mono)}
+.quick button[aria-pressed=true],.nets button[aria-pressed=true]{background:#086855;border-color:#086855;color:white}
+article{padding:22px 24px}
+article p{font-size:14px}
+.key{background:#ecf7f4;border-left:3px solid #14937a;padding:10px 13px;margin:16px 0 8px;font-size:14px;color:#104c45}
+.box{margin:16px 0 8px;overflow-x:auto}
+table{border-collapse:collapse;text-align:left;font-size:14px;width:100%;white-space:nowrap;font-variant-numeric:tabular-nums}
+th,td{padding:8px 9px;border-bottom:1px solid #e2e9ee}
+th{background:#f3f6f8;color:#54697c;font-size:13px;font-weight:500}
+td{font-family:var(--mono),"Microsoft YaHei"}
+.ref{font:700 14px var(--mono);text-decoration:underline;text-underline-offset:3px;color:var(--green)}
+.bad{color:#b54218;font-weight:700}
+.good{color:#00745f;font-weight:700}
+details{margin-top:15px;font-size:14px}
+summary{cursor:pointer;color:#305472;font-weight:600}
+a{color:var(--green);text-underline-offset:3px}
+footer{padding:20px 0 30px;line-height:2}
+footer a{margin-right:10px}
+@media(max-width:1000px){.grid{grid-template-columns:1fr}aside{position:static}nav{gap:16px}article{padding:18px}header .source{margin:0}header>div{gap:8px 15px}}
+@media(max-width:560px){nav{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;font-size:14px}.tools{padding:12px}.tools strong{width:100%}.caption{font-size:11px}.row{margin:14px 0}.ref,td{font-size:13px}th,td{padding:7px}#detail{padding:14px} .row small{margin-top:-8px}header .source{font-size:12px}}
+</style>
+</head>
+<body>
+<header><div><strong>PCB<span>Guard</span></strong><small>工程审查与实物诊断</small><span id="source" class="source"></span></div></header>
+<main>
+<div class="row"><h1>双路串化板为什么只识别一路？</h1><small>RK3588　/　MAX96716A　/　MAX96717　/　IMX678</small></div>
+<div class="warn" id="thermal"></div>
+<nav aria-label="诊断记录" id="nav"></nav>
+<div class="grid">
+<aside>
+  <div class="tools"><strong>12 月 12 日交付版 · 测点定位</strong>
+    <select id="layer" aria-label="显示哪一层"><option value="0">双面叠加</option><option value="1">仅顶层</option><option value="2">仅底层</option></select>
+    <select id="locate" aria-label="按位号定位"></select>
+  </div>
+  <canvas id="pcb" aria-label="从顶面俯视的器件位置示意，可通过上方位号列表定位"></canvas>
+  <div class="caption"><span>顶视坐标 · 底层透视，未镜像</span><span>器件轮廓为示意</span></div>
+  <div id="detail">
+    <div><b id="part"></b><span id="partName"></span></div>
+    <small id="meta"></small>
+    <div class="nets" id="nets"></div>
+    <div class="quick" id="quick"></div>
+    <p class="note">点位号定位器件，点引脚查看同网器件。历史实物与交付版布局可能不同，请按板号核对。</p>
+  </div>
+</aside>
+<article id="article" aria-live="polite"></article>
+</div>
+</main>
+<footer>
+数据来自 2026 年 11 月至 12 月的历史测量、嘉立创网表和 RK3588 日志。板图按交付工程坐标绘制，网络结论限于设计数据。<br>
+<a href="https://www.ti.com/lit/ds/symlink/tps54202.pdf">TPS54202 手册</a>
+<a href="https://www.ti.com/lit/ds/symlink/tps62067.pdf">TPS62067 手册</a>
+<a href="https://www.analog.com/media/en/technical-documentation/data-sheets/max96717.pdf">MAX96717 手册</a>
+<a href="../examples/serializer/retest.log">五轮原始读数</a>
+<a href="../examples/serializer/boot.log">摄像头启动日志</a>
+</footer>
+<script id="case" type="application/json">__CASE_DATA__</script>
+<script>
+const data = JSON.parse(document.getElementById('case').textContent);
+const {parts, design, history: evidence, gmsl} = data;
+const byId = id => document.getElementById(id);
+const canvas = byId('pcb');
+const ctx = canvas.getContext('2d');
+const names = Object.keys(parts).sort((a,b) => a.localeCompare(b, 'en', {numeric:true}));
+let selected = 'U7';
+let highlight = '';
+let refs = [];
+const escapeText = value => String(value ?? '缺数据').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+byId('source').textContent = data.source + '  /  ' + names.length + ' 个器件';
+byId('thermal').textContent = evidence.thermal;
+for (const ref of names) byId('locate').add(new Option(ref,ref));
+const visible = part => !Number(byId('layer').value) || Number(byId('layer').value) === part.layer;
+const pos = part => [part.x + 110, 944.882 - part.y + 140];
+
+function draw() {
+  const width = 2779, height = 1275;
+  const ratio = Math.max(1,window.devicePixelRatio || 1);
+  canvas.width = Math.round(canvas.clientWidth * ratio);
+  canvas.height = Math.round(canvas.clientHeight * ratio);
+  ctx.scale(canvas.width/width,canvas.height/height);
+  ctx.fillStyle = '#0d2234';
+  ctx.fillRect(0,0,width,height);
+  ctx.lineWidth = 2;
+  ctx.fillStyle = '#104943';
+  ctx.strokeStyle = '#559587';
+  ctx.beginPath();
+  ctx.roundRect(110,140,2559,945,40);
+  ctx.fill();
+  ctx.stroke();
+  const layer = Number(byId('layer').value);
+  ctx.lineCap = 'round';
+  for (const [side,x,y,u,v,w,name] of data.drawing.traces) {
+    if (layer && layer !== side) continue;
+    ctx.strokeStyle = name && name === highlight ? '#ffd771' : side === 2 ? '#33888889' : '#57a57e66';
+    ctx.lineWidth = Math.min(w,38);
+    ctx.beginPath();
+    ctx.moveTo(x+110,1085-y);
+    ctx.lineTo(u+110,1085-v);
+    ctx.stroke();
+  }
+  for (const [x,y] of data.drawing.holes) {
+    ctx.fillStyle = '#06292b';
+    ctx.strokeStyle = '#659485';
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.arc(x+110,1085-y,8,0,Math.PI*2);
+    ctx.fill();
+    ctx.stroke();
+  }
+  for (const name of names) {
+    const part = parts[name];
+    if (!visible(part)) continue;
+    const [x,y] = pos(part);
+    const onNet = highlight && Object.values(part.pins).includes(highlight);
+    const focus = name === selected;
+    ctx.save();
+    ctx.translate(x,y);
+    ctx.rotate(-part.angle*Math.PI/180);
+    if (name.startsWith('SCREW')) {
+      ctx.fillStyle='#0d2234';
+      ctx.beginPath();
+      ctx.arc(0,0,44,0,Math.PI*2);
+      ctx.fill();
+      ctx.restore();
+      continue;
+    }
+    const chip = /^U/.test(name);
+    const socket = /^(RF|P)/.test(name);
+    let [w,h] = [43,24];
+    if (socket) [w,h] = name.startsWith('P') ? [360,100] : [115,110];
+    else if (chip) [w,h] = ['U4','U9'].includes(name) ? [180,180] : [78,77];
+    else if (/^[LX]/.test(name)) [w,h] = [95,90];
+    ctx.fillStyle = focus ? '#ffcf6a' : onNet ? '#9efae4' : '#d4be87';
+    if (chip || socket) {
+      const count = socket ? 12 : 6;
+      for (let i=0; i<count; i++) {
+        const dx = (i+.5)*w/count-w/2-4;
+        ctx.fillRect(dx,-h/2-10,8,h+20);
+      }
+    } else ctx.fillRect(-w/2,-h/2,w,h);
+    ctx.fillStyle = focus ? '#ffcd59' : onNet ? '#83edc3' : part.layer===1 ? '#152b31' : '#1d3851';
+    ctx.strokeStyle = focus || onNet ? '#fff2af' : '#6c9b9a';
+    ctx.lineWidth = onNet ? 5 : 2;
+    const a = chip || socket ? w : w*.60;
+    ctx.fillRect(-a/2,-h/2,a,h);
+    ctx.strokeRect(-a/2,-h/2,a,h);
+    ctx.restore();
+    if (['RF1','RF2','U4','U9','P1','P2'].includes(name) && name !== selected) {
+      ctx.fillStyle = onNet ? '#0c3832' : '#e3f2ef';
+      ctx.font = 'bold 45px Consolas, monospace';
+      ctx.textAlign = 'center';
+      ctx.fillText(name,x,y+15);
+    }
+  }
+  if (!parts[selected] || !visible(parts[selected])) return;
+  const [x,y] = pos(parts[selected]);
+  const right = x < width-570;
+  const tx = x+(right ? 155 : -155);
+  const ty = y<415 ? y+200 : y-195;
+  ctx.strokeStyle='#ffda77';
+  ctx.lineWidth=9;
+  ctx.beginPath();
+  ctx.arc(x,y,66,0,2*Math.PI);
+  ctx.stroke();
+  ctx.beginPath();
+  ctx.moveTo(x+(right?44:-44),y+(ty>y?48:-48));
+  ctx.lineTo(tx,ty);
+  ctx.stroke();
+  ctx.font='bold 67px Consolas, monospace';
+  const labelWidth = ctx.measureText(selected).width+54;
+  const left = right ? tx-10 : tx-labelWidth+10;
+  ctx.fillStyle='#ffda77';
+  ctx.fillRect(left,ty-49,labelWidth,98);
+  ctx.textAlign='center';
+  ctx.fillStyle='#15293b';
+  ctx.fillText(selected,left+labelWidth/2,ty+22);
+}
+
+function selectPart(ref, network) {
+  const p = parts[ref];
+  if (!p) return;
+  selected = ref;
+  if (!visible(p)) byId('layer').value = String(p.layer);
+  highlight = network ?? Object.values(p.pins).find(n => n && n !== 'GND') ?? '';
+  byId('locate').value=ref;
+  byId('part').textContent = ref;
+  byId('partName').textContent = p.name;
+  const peers = highlight ? names.filter(n => n!==ref && Object.values(parts[n].pins).includes(highlight)) : [];
+  byId('meta').textContent = (p.layer===1?'顶层':'底层') + '  ·  原始坐标 (' + p.x + ', ' + p.y + ')  ·  ' +
+    (highlight ? highlight + ' 同网另有 ' + peers.length + ' 个器件' : '无已选网络');
+  byId('nets').replaceChildren();
+  for (const [pin,n] of Object.entries(p.pins)) {
+    if (!n) continue;
+    const button = document.createElement('button');
+    button.textContent=pin+' · '+n;
+    button.setAttribute('aria-pressed',String(n===highlight));
+    button.onclick=()=>selectPart(ref,n);
+    byId('nets').append(button);
+  }
+  byId('quick').replaceChildren();
+  for (const r of new Set([...refs,...peers.slice(0,6)])) {
+    if (!parts[r]) continue;
+    const button=document.createElement('button');
+    button.textContent=r;
+    button.setAttribute('aria-pressed',String(r===ref));
+    button.onclick=()=>selectPart(r, peers.includes(r) ? highlight : undefined);
+    byId('quick').append(button);
+  }
+  draw();
+}
+byId('locate').onchange=e=>selectPart(e.target.value);
+byId('layer').onchange=()=>{
+  if (!visible(parts[selected])) selectPart(names.find(n=>visible(parts[n])));
+  else draw();
+};
+canvas.onclick=e=>{
+  const box=canvas.getBoundingClientRect();
+  const x=(e.clientX-box.left)*2779/box.width, y=(e.clientY-box.top)*1275/box.height;
+  let nearest, distance=100;
+  for (const n of names) {
+    if (!visible(parts[n])) continue;
+    const [u,v]=pos(parts[n]);
+    const d=Math.hypot(x-u,y-v);
+    if (d<distance) { nearest=n; distance=d; }
+  }
+  if (nearest) selectPart(nearest);
+};
+window.addEventListener('resize',draw);
+function table(columns, rows) {
+  return '<div class="box"><table><thead><tr>'+columns.map(c=>'<th>'+c+'</th>').join('')+
+    '</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(cell=>'<td>'+cell+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+}
+function refButton(pin) {
+  const [ref,n] = pin.split('.');
+  return '<button class="ref" data-part="'+escapeText(ref)+'" data-pin="'+escapeText(n||'')+'">'+escapeText(pin)+'</button>';
+}
+function status(value) {
+  const color = value==='通过'?'good':value==='不符'?'bad':'';
+  return '<span class="'+color+'">'+escapeText(value)+'</span>';
+}
+const hex = n => n == null ? '缺读数' : '0x'+n.toString(16).padStart(2,'0').toUpperCase();
+const title = s => '<h2>'+s+'</h2>';
+const text = s => '<p>'+s+'</p>';
+const key = s => '<div class="key">'+s+'</div>';
+const volts = v => Number.isFinite(v) ? v.toFixed(2)+' V' : '未测';
+
+function audit() {
+  const first=data.links[0];
+  const rows=first.members.map((m,i)=>[refButton(m),...first.nets[i].map(escapeText)]);
+  const results=data.links.map(l=>[escapeText(l.name),...l.status.map(status)]);
+  const changed=first.status.join('/')==='通过/不符/通过';
+  const scans=data.scan.map((scan,index)=>{
+    const list=Object.entries(scan.splits).map(([net,groups])=>{
+      const members=Object.entries(groups).map(([name,pins])=>
+        escapeText(name)+'（'+pins.length+' 点）'+(pins.length<=6?pins.map(refButton).join(' '):''));
+      return text(escapeText(net)+' → '+members.join(' + '));
+    });
+    return '<h3>'+(index?'交付版':'旧 PCB')+' · 比对 '+scan.compared+' 个针脚</h3>'+
+      text('发现 '+list.length+' 个原理图网络在 PCB 中分属多个网络，缺少匹配 '+scan.missing.length+' 个针脚。')+
+      (scan.missing.length?text(escapeText(scan.missing.join('、'))):'')+list.join('');
+  });
+  return title('原理图改好了，PCB 跟上了吗？')+
+    text('用 B 路 5 V 输出电容 C27 的 2 脚作参照，追踪到 C34 和 U7 的使能、模拟供电与功率供电脚。')+
+    table(['节点','12/10 原理图','12/10 PCB','12/12 PCB'],rows)+
+    key(changed ? '旧 PCB 中 U7 供电脚与 C27 电源端分属两个网络。交付版已把这组焊盘归入 B 路 5 V。早期实物飞线导通由用户确认。' : '按当前输入重新核对三列网名。缺少针脚或网名时保留待核实。')+
+    text('6 脚是 PG，负责把 1 V 电源就绪状态送给 U8。检查 '+refButton('U7.6')+'、'+refButton('R39.1')+'、'+refButton('U8.5')+' 是否同网。')+
+    table(['网络关系','原理图','旧 PCB','交付版'],results)+
+    '<details><summary>全板扫描 · 查看其他网络差异</summary>'+scans.join('')+
+    text('D1、D3 的旧版器件名和焊盘编号对应关系有变化，需结合器件手册核实。整网改名按同一组处理，结果仅覆盖有网名的原理图引脚。')+'</details>'+
+    '<details><summary>展开 R36 的阻值资料冲突</summary>'+
+    text('旧原理图显示 '+escapeText(data.r36[0])+'，库器件名为 '+escapeText(data.r36[1])+'，交付版 '+refButton('R36')+' 的器件名为 '+escapeText(data.r36[2])+'。需按实际装配批次核对阻值。')+'</details>';
+}
+
+function power() {
+  const h=evidence.power;
+  const rows=data.rails.map(r=>[refButton(r.point),refButton(r.ic),volts(r.expected),volts(r.reading),
+    r.reading==null?'未测':((r.reading/r.expected-1)*100).toFixed(1)+'%']);
+  const stages=h.later.map(r=>[escapeText(r.stage),refButton(r.point),volts(r.voltage)]);
+  const rail = data.rails[0];
+  const readings=[rail.reading,...h.later.filter(r=>r.point===rail.point).map(r=>r.voltage)];
+  const count=readings.filter(v=>v>design.downstream_max_v).length;
+  return title('同一块板上，为什么一级偏高、后两级偏低？')+
+    text(escapeText(h.source))+table(['测点','芯片','设计值','早期实测','偏差'],rows)+
+    table(['干预记录','测点','历史读数'],stages)+
+    key('C3 共 '+count+' 次历史读数超过后级 TPS62067 的推荐输入上限 '+design.downstream_max_v+' V。'+escapeText(h.update))+
+    text('另一次反馈端测量中，U1 为 '+volts(h.feedback.U1)+'，U6 为 '+volts(h.feedback.U6)+'。U1 典型反馈基准为 0.596 V。两次换件后的最新反馈读数待核实。')+
+    '<details open><summary>从原理图还原分压计算</summary>'+
+    data.rails.map(r=>text(refButton(r.upper)+' / '+refButton(r.lower)+'　'+r.reference_v+' × (1 + '+(r.high/1000)+' / '+(r.low/1000)+') ≈ '+volts(r.expected))).join('')+
+    text(escapeText(h.resistance_note))+'</details>';
+}
+
+function assembly() {
+  const rows=data.assembly.map(r=>[refButton(r.ref),escapeText(r.target),escapeText(r.fitted),
+      r.ratio===1?'一致':'<span class="bad">'+r.ratio+' ×</span>']);
+  return title('两批电容，容量偏差方向相反')+text('逐颗读取原理图标称值，统一换算为法拉后比较。实装数据来自你的返修记录。')+
+    evidence.assembly.map((a,i)=>{
+      const groupRows=rows.filter((_,j)=>data.assembly[j].stage===a.stage);
+      return '<h3>'+escapeText(a.stage)+'</h3>'+text(escapeText(a.note))+table(['位号','设计值','口述实装','实装 / 设计'],groupRows);
+    }).join('')+
+    key(refButton('C21.1')+' 和 '+refButton('C18.1')+' 对应 U4 第 14 脚 CAP_VDD。'+refButton('C3.2')+' 位于 5 V 输出端。同样的标称容量，在电路中的作用取决于接在哪个节点。');
+}
+
+function swap() {
+  const rows=evidence.swap.map(s=>[escapeText(s.stage),escapeText(s.J1),escapeText(s.J2),escapeText(s.enable),escapeText(s.ack)]);
+  const failures=gmsl.isolated.filter(state=>state==='未锁定').length;
+  return title('故障跟着哪个接口走？')+
+    text('J1、J2 是解串板接口，RF1、RF2 是定制板接口。互换同轴线后，设备地址随所选链路变化。')+
+    table(['状态','J1 接','J2 接','使能','应答地址'],rows)+
+    text(evidence.swap.map(s=>escapeText(s.wiring)).join('，')+'。0x01 仅选通 J1，0x02 仅选通 J2。未选通时，锁定位为零不能独立证明故障。')+
+    '<h3>单独选通 J2 的对照</h3>'+
+    text('换线前，J2 连接 '+escapeText(evidence.swap[0].J2)+'。单独选通 J2 后有 '+failures+' / '+gmsl.isolated.length+' 次未锁定。')+
+    key('历史故障优先排查范围　<b>'+escapeText(gmsl.suspect)+'</b>。'+gmsl.success.map(([j,r])=>escapeText(j)+' 连 '+refButton(r)+' 曾锁定并应答').join('，')+'。')+
+    text('静态电压正常时，再复核复位、时钟和内部电源。'+escapeText(evidence.clock))+
+    text('点 '+refButton('C24')+'、'+refButton('C48')+' 对照两路晶振位置。<a href="../examples/serializer/isolated.log">查看 8 次采样</a>');
+}
+
+function retest() {
+  const rows=gmsl.samples.map((s,i)=>[i+1,hex(s['0x0f00']),hex(s['0x0013'])+' / '+hex(s['0x5009']),
+    hex(s['0x40 id'])+' / '+hex(s['0x41 id']),status(s.ok?'通过':'待查')]);
+  return title('换 C21 后，两路真的都回来了吗？')+
+    text(escapeText(evidence.rework))+
+    table(['轮次','使能','J1 / J2 锁定寄存器','两颗 ID','结果'],rows)+
+    text('0x0F00 的低两位决定各路是否选通。0x0013 和 0x5009 各看 bit 3。读到正确 ID 且两路同时选通并锁定，该轮才通过。')+
+    key('双路符合条件 '+gmsl.passed+' / '+gmsl.samples.length+' 轮。启动日志中 IMX678 识别到 '+(gmsl.sensors.join('、')||'零个地址')+'。'+
+      (gmsl.verified?'通信复测通过。':'通信证据待复核。'))+
+    text(escapeText(evidence.video))+
+    '<h3>为什么还要保留待查项？</h3>'+
+    text(refButton('C21.1')+' 与 '+refButton('C18.1')+' 并联在 '+refButton('U4.14')+' 内部电源节点。更换后通信恢复支持优先检查这一支路。缺少瞬态测量，无法单独确认电容、焊接或其他变化各自的影响。')+
+    text('焦味和早期冒烟仍需独立排查。可先在完全断电并确认储能释放后，对照返修点、焊接和 A/B 两路外观。');
+}
+
+const tabs=[
+  ['工程改版',audit,['U7','C34','C27','R39','U8','R36'],'VCC_5V_2'],
+  ['电源实测',power,['C3','C11','C13','U1','R11','R12','C27']],
+  ['贴片错料',assembly,['C21','C45','C14','C38','C16','C40','C17','C41']],
+  ['换线定位',swap,['RF1','RF2','U4','U9','C24','C48']],
+  ['双路复测',retest,['C21','C18','U4','C45','C42','U9']]
+];
+function setTab(index) {
+  const [,render,points,network]=tabs[index];
+  refs=points;
+  byId('article').innerHTML=render();
+  Array.from(byId('nav').children).forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));
+  byId('layer').value='0';
+  selectPart(points[0],network);
+}
+tabs.forEach(([label],i)=>{
+  const b=document.createElement('button');
+  b.textContent=label;
+  b.onclick=()=>setTab(i);
+  byId('nav').append(b);
+});
+byId('article').onclick=e=>{
+  const b=e.target.closest('[data-part]');
+  if (!b) return;
+  const ref=b.dataset.part;
+  selectPart(ref,parts[ref]?.pins[b.dataset.pin]);
+  if (window.innerWidth<=1000) canvas.scrollIntoView({block:'center'});
+};
+setTab(0);
+</script>
+</body>
+</html>
